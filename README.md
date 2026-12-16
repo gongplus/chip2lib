@@ -8,6 +8,13 @@
 
 ---
 
+## 项目演示视频
+
+- 成片（1920×1080，2 分 36.8 秒，中文字幕）：[`docs/video/chip2lib_demo_1080p.mp4`](docs/video/chip2lib_demo_1080p.mp4)
+- 封面：[`docs/video/cover_1080p.png`](docs/video/cover_1080p.png)
+- 分镜时间轴、核验说明与发布文案：[`docs/video/README.md`](docs/video/README.md)
+- 旁白音色「闻怀之」· 百炼 `qwen-audio-3.1-tts-flash` 合成；视频展示真实 CLI 输出、真实数据手册页、lceda-pro 4.1.128 实测截图与异常拦截演示。
+
 ## 核心结果（全部可一键复现）
 
 | 验收项 | 结果 |
@@ -29,7 +36,7 @@
 要求 Python ≥ 3.11（实测 3.11.9）；验证环节需要本机安装嘉立创 EDA 专业版（实测 4.1.128，自动探测 `D:\lceda-pro-4.1.128\lceda-pro.exe` 或通过 `--cli` 指定）。
 
 ```bash
-git clone <repo-url> chip2lib && cd chip2lib
+git clone https://github.com/gongplus/chip2lib.git chip2lib && cd chip2lib
 pip install -e ".[dev]"        # 运行依赖：pydantic / PyYAML / PyMuPDF / typer；开发：pytest
 chip2lib doctor                # 检查 Python、lceda-pro CLI、12 份手册、芯片卡与 LLM 预设
 ```
@@ -159,7 +166,7 @@ bench/        benchmark.json + report.md（A1–A9 基准报告）
 src/chip2lib/ 核心包（extract/ 抽取、ipc7351/ 封装、symbol/footprint/eprj3 格式、check/mutate/rules、builder/cases/verify/official/bench/cli）
 tests/        61 项 pytest 测试
 scripts/      芯片卡重建等辅助脚本
-docs/         竞品调研报告、立项文案、CLI 验证记录、演示视频脚本
+docs/         竞品调研报告、立项文案、CLI 验证记录、演示视频（成片/封面/字幕/旁白）
 research/     竞品调研原始数据（GitHub 话题仓库清单）
 dist/         本地生成物（chip2lib build --library 输出，未入库）
 references/   官方四层板参考工程（版权材料，未入库）
