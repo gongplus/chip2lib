@@ -1,0 +1,72 @@
+{
+  "name": "ch340c-usb-uart",
+  "owner_uuid": "dbff0e2b2884c983f354e6d7a9006e9d",
+  "creator_uuid": "dbff0e2b2884c983f354e6d7a9006e9d",
+  "created_at": "2026-12-01 10:00:00",
+  "updated_at": "2026-12-01 10:00:00",
+  "modifier_uuid": "dbff0e2b2884c983f354e6d7a9006e9d",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "9404c38d037b2db0": {
+        "uuid": "9404c38d037b2db0",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "38771b6a34e0a1a7": {
+        "uuid": "38771b6a34e0a1a7",
+        "name": "Schematic1",
+        "board": "9404c38d037b2db0",
+        "source": "",
+        "version": "1796083200010",
+        "updateTime": 1796083200010
+      }
+    },
+    "sheets": {
+      "f3992b7ff3cb8d53": {
+        "uuid": "f3992b7ff3cb8d53",
+        "title": "P1",
+        "schematic_uuid": "38771b6a34e0a1a7",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796083200020",
+        "updateTime": 1796083200020
+      }
+    },
+    "pcbs": {
+      "110840d33ec34fd0": {
+        "uuid": "110840d33ec34fd0",
+        "title": "PCB1",
+        "board": "9404c38d037b2db0",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796083200030",
+        "updateTime": 1796083200030
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "dbff0e2b2884c983f354e6d7a9006e9d"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

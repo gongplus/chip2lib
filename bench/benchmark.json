@@ -1,0 +1,887 @@
+{
+  "tool": "Chip2Lib 芯库",
+  "generated_at": "2026-12-16T20:07:13+08:00",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "lceda_verified": true,
+  "elapsed_sec": 91.6,
+  "summary": {
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "A4": true,
+    "A5": true,
+    "A6": true,
+    "A7": true,
+    "A8": true,
+    "A9": false
+  },
+  "sections": {
+    "A1": {
+      "ok": true,
+      "chips": 12,
+      "datasheet_sha256_ok": 12,
+      "citation_coverage_min": 100.0,
+      "deterministic_chips": 8,
+      "deterministic_exact": 8,
+      "rows": [
+        {
+          "mpn": "2N7002",
+          "package": "SOT-23-3",
+          "pins": 3,
+          "datasheet_pages": 5,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "manual-review(LLM-fallback capable)",
+          "method": "curated",
+          "exact": null
+        },
+        {
+          "mpn": "AMS1117-3.3",
+          "package": "SOT-223",
+          "pins": 4,
+          "datasheet_pages": 8,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "manual-review(LLM-fallback capable)",
+          "method": "curated",
+          "exact": null
+        },
+        {
+          "mpn": "CH32V203C8T6",
+          "package": "LQFP-48",
+          "pins": 48,
+          "datasheet_pages": 64,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 48,
+          "num_match": true,
+          "name_eq": 48,
+          "type_eq": 48,
+          "confidence": 0.95,
+          "exact": true
+        },
+        {
+          "mpn": "CH340C",
+          "package": "SOP-16",
+          "pins": 16,
+          "datasheet_pages": 16,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "manual-review(LLM-fallback capable)",
+          "method": "curated",
+          "exact": null
+        },
+        {
+          "mpn": "ESP32-C3",
+          "package": "QFN-32-EP(5x5)",
+          "pins": 33,
+          "datasheet_pages": 60,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 33,
+          "num_match": true,
+          "name_eq": 33,
+          "type_eq": 33,
+          "confidence": 0.95,
+          "exact": true
+        },
+        {
+          "mpn": "ME6211C33M5G-N",
+          "package": "SOT-23-5",
+          "pins": 5,
+          "datasheet_pages": 20,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 5,
+          "num_match": true,
+          "name_eq": 5,
+          "type_eq": 5,
+          "confidence": 0.88,
+          "exact": true
+        },
+        {
+          "mpn": "MPU-6050",
+          "package": "QFN-24-EP(4x4)",
+          "pins": 25,
+          "datasheet_pages": 52,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 25,
+          "num_match": true,
+          "name_eq": 25,
+          "type_eq": 25,
+          "confidence": 0.884,
+          "exact": true
+        },
+        {
+          "mpn": "STM32F103RCT6",
+          "package": "LQFP-64",
+          "pins": 64,
+          "datasheet_pages": 143,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 64,
+          "num_match": true,
+          "name_eq": 64,
+          "type_eq": 64,
+          "confidence": 0.95,
+          "exact": true
+        },
+        {
+          "mpn": "STM32F103VET6",
+          "package": "LQFP-100",
+          "pins": 100,
+          "datasheet_pages": 143,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 100,
+          "num_match": true,
+          "name_eq": 100,
+          "type_eq": 100,
+          "confidence": 0.95,
+          "exact": true
+        },
+        {
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pins": 6,
+          "datasheet_pages": 14,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "manual-review(LLM-fallback capable)",
+          "method": "curated",
+          "exact": null
+        },
+        {
+          "mpn": "W25Q64JVSSIQ",
+          "package": "SOP-8(208mil)",
+          "pins": 8,
+          "datasheet_pages": 100,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 8,
+          "num_match": true,
+          "name_eq": 8,
+          "type_eq": 8,
+          "confidence": 0.95,
+          "exact": true
+        },
+        {
+          "mpn": "W25Q64JVZPIQ",
+          "package": "WSON-8-EP(6x5)",
+          "pins": 9,
+          "datasheet_pages": 100,
+          "sha256_ok": true,
+          "citation_coverage": 100.0,
+          "extracted_by": "rules+tables(deterministic)",
+          "method": "tables",
+          "rerun_pins": 9,
+          "num_match": true,
+          "name_eq": 9,
+          "type_eq": 9,
+          "confidence": 0.95,
+          "exact": true
+        }
+      ]
+    },
+    "A2": {
+      "ok": true,
+      "chips": 12,
+      "rows": [
+        {
+          "mpn": "2N7002",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "AMS1117-3.3",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "CH32V203C8T6",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "CH340C",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "ESP32-C3",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "ME6211C33M5G-N",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "MPU-6050",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "STM32F103RCT6",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "STM32F103VET6",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "USBLC6-2SC6",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "W25Q64JVSSIQ",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        },
+        {
+          "mpn": "W25Q64JVZPIQ",
+          "lint_issues": 0,
+          "verify_issues": 0,
+          "issues": []
+        }
+      ],
+      "official_reference": {
+        "chip": "CH32V203C8T6",
+        "reference_dir": "C:\\Users\\18192\\Desktop\\aipcb\\references\\official-4layer-badge",
+        "symbol": {
+          "uuid": "d2f47ec11c3cfb9c",
+          "official_pins": 48,
+          "ours_pins": 48,
+          "pin_count_match": true,
+          "common": 48,
+          "name_exact": 26,
+          "name_normalized": 26,
+          "name_match_pct": 54.17,
+          "primary_name_match": 46,
+          "primary_name_match_pct": 95.83,
+          "mismatches": [
+            {
+              "pin": 24,
+              "official": "VDD_VIO_1",
+              "chip2lib": "VDD_IO_1"
+            },
+            {
+              "pin": 48,
+              "official": "VDD_VIO_3",
+              "chip2lib": "VDD_IO_3"
+            }
+          ]
+        },
+        "footprint": {
+          "uuid": "f3115d51c8c57bba",
+          "official_pads": 48,
+          "ours_pads": 48,
+          "pad_count_match": true,
+          "common": 48,
+          "center_max_delta_mm": 0.0001,
+          "center_mean_delta_mm": 0.0001,
+          "size_x_max_delta_mm": 0.0,
+          "size_y_max_delta_mm": 0.0,
+          "worst_pad": {
+            "pad": "1",
+            "center_delta_mm": 0.0001
+          }
+        }
+      }
+    },
+    "A3": {
+      "ok": true,
+      "chips": 12,
+      "families": [
+        "dfn",
+        "qfn",
+        "qfp",
+        "sop",
+        "sot223",
+        "sot23"
+      ],
+      "rows": [
+        {
+          "mpn": "2N7002",
+          "package": "SOT-23-3",
+          "family": "sot23",
+          "pads": 3,
+          "pad_eq_pin": true,
+          "pitch_mm": 1.9,
+          "body_mm": [
+            2.9,
+            1.3
+          ],
+          "lead_span_mm": 2.4,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "AMS1117-3.3",
+          "package": "SOT-223",
+          "family": "sot223",
+          "pads": 4,
+          "pad_eq_pin": true,
+          "pitch_mm": 2.3,
+          "body_mm": [
+            6.5,
+            3.5
+          ],
+          "lead_span_mm": 7.0,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "CH32V203C8T6",
+          "package": "LQFP-48",
+          "family": "qfp",
+          "pads": 48,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.5,
+          "body_mm": [
+            7.0,
+            7.0
+          ],
+          "lead_span_mm": 9.0,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "CH340C",
+          "package": "SOP-16",
+          "family": "sop",
+          "pads": 16,
+          "pad_eq_pin": true,
+          "pitch_mm": 1.27,
+          "body_mm": [
+            9.9,
+            3.9
+          ],
+          "lead_span_mm": 6.0,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "ESP32-C3",
+          "package": "QFN-32-EP(5x5)",
+          "family": "qfn",
+          "pads": 33,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.5,
+          "body_mm": [
+            5.0,
+            5.0
+          ],
+          "lead_span_mm": null,
+          "ep": true,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "ME6211C33M5G-N",
+          "package": "SOT-23-5",
+          "family": "sot23",
+          "pads": 5,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.95,
+          "body_mm": [
+            3.0,
+            1.7
+          ],
+          "lead_span_mm": 2.8,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "MPU-6050",
+          "package": "QFN-24-EP(4x4)",
+          "family": "qfn",
+          "pads": 25,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.5,
+          "body_mm": [
+            4.0,
+            4.0
+          ],
+          "lead_span_mm": null,
+          "ep": true,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "STM32F103RCT6",
+          "package": "LQFP-64",
+          "family": "qfp",
+          "pads": 64,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.5,
+          "body_mm": [
+            10.0,
+            10.0
+          ],
+          "lead_span_mm": 12.0,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "STM32F103VET6",
+          "package": "LQFP-100",
+          "family": "qfp",
+          "pads": 100,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.5,
+          "body_mm": [
+            14.0,
+            14.0
+          ],
+          "lead_span_mm": 16.0,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "family": "sot23",
+          "pads": 6,
+          "pad_eq_pin": true,
+          "pitch_mm": 0.95,
+          "body_mm": [
+            2.9,
+            1.6
+          ],
+          "lead_span_mm": 2.8,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "W25Q64JVSSIQ",
+          "package": "SOP-8(208mil)",
+          "family": "sop",
+          "pads": 8,
+          "pad_eq_pin": true,
+          "pitch_mm": 1.27,
+          "body_mm": [
+            5.28,
+            5.28
+          ],
+          "lead_span_mm": 7.9,
+          "ep": false,
+          "verify_issues": 0
+        },
+        {
+          "mpn": "W25Q64JVZPIQ",
+          "package": "WSON-8-EP(6x5)",
+          "family": "dfn",
+          "pads": 9,
+          "pad_eq_pin": true,
+          "pitch_mm": 1.27,
+          "body_mm": [
+            6.0,
+            5.0
+          ],
+          "lead_span_mm": null,
+          "ep": true,
+          "verify_issues": 0
+        }
+      ]
+    },
+    "A4": {
+      "ok": true,
+      "with_lceda": true,
+      "rows": [
+        {
+          "slug": "ch32v203-minimal",
+          "title": "CH32V203C8T6 最小系统（USB 5V → ME6211 3V3）",
+          "components": 15,
+          "nets": 11,
+          "nc_pins": 34,
+          "layout_issues": [],
+          "format_ok": true,
+          "lceda_ok": true,
+          "sch_drc_count": 0,
+          "sch_drc_errors": [],
+          "pcb_vs_sch_ok": true,
+          "netlist_match": true,
+          "netlist_expected_pins": 47,
+          "netlist_actual_pins": 47,
+          "pcb_drc_unrouted": 2,
+          "component_count": 15,
+          "ok": true
+        },
+        {
+          "slug": "esp32-c3-flash",
+          "title": "ESP32-C3 + W25Q64 外部 Flash 系统（USB 5V → ME6211 3V3）",
+          "components": 14,
+          "nets": 16,
+          "nc_pins": 15,
+          "layout_issues": [],
+          "format_ok": true,
+          "lceda_ok": true,
+          "sch_drc_count": 0,
+          "sch_drc_errors": [],
+          "pcb_vs_sch_ok": true,
+          "netlist_match": true,
+          "netlist_expected_pins": 59,
+          "netlist_actual_pins": 59,
+          "pcb_drc_unrouted": 2,
+          "component_count": 14,
+          "ok": true
+        },
+        {
+          "slug": "ch340c-usb-uart",
+          "title": "CH340C USB 转 UART 模块（USBLC6 ESD + V3 去耦）",
+          "components": 7,
+          "nets": 9,
+          "nc_pins": 8,
+          "layout_issues": [],
+          "format_ok": true,
+          "lceda_ok": true,
+          "sch_drc_count": 0,
+          "sch_drc_errors": [],
+          "pcb_vs_sch_ok": true,
+          "netlist_match": true,
+          "netlist_expected_pins": 26,
+          "netlist_actual_pins": 26,
+          "pcb_drc_unrouted": 2,
+          "component_count": 7,
+          "ok": true
+        }
+      ]
+    },
+    "A5": {
+      "ok": true,
+      "chips": [
+        "2N7002",
+        "AMS1117-3.3",
+        "CH32V203C8T6",
+        "CH340C",
+        "ESP32-C3",
+        "ME6211C33M5G-N",
+        "MPU-6050",
+        "STM32F103RCT6",
+        "STM32F103VET6",
+        "USBLC6-2SC6",
+        "W25Q64JVSSIQ",
+        "W25Q64JVZPIQ"
+      ],
+      "total_expected": 72,
+      "total_hit": 72,
+      "recall": 1.0,
+      "rows": [
+        {
+          "mpn": "2N7002",
+          "rules": 1,
+          "expected": 0,
+          "hit": 0,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "AMS1117-3.3",
+          "rules": 6,
+          "expected": 4,
+          "hit": 4,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "CH32V203C8T6",
+          "rules": 15,
+          "expected": 9,
+          "hit": 9,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "CH340C",
+          "rules": 13,
+          "expected": 6,
+          "hit": 6,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "ESP32-C3",
+          "rules": 15,
+          "expected": 11,
+          "hit": 11,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "ME6211C33M5G-N",
+          "rules": 8,
+          "expected": 6,
+          "hit": 6,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "MPU-6050",
+          "rules": 15,
+          "expected": 10,
+          "hit": 10,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "STM32F103RCT6",
+          "rules": 14,
+          "expected": 7,
+          "hit": 7,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "STM32F103VET6",
+          "rules": 12,
+          "expected": 7,
+          "hit": 7,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "USBLC6-2SC6",
+          "rules": 5,
+          "expected": 4,
+          "hit": 4,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "W25Q64JVSSIQ",
+          "rules": 7,
+          "expected": 3,
+          "hit": 3,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        },
+        {
+          "mpn": "W25Q64JVZPIQ",
+          "rules": 8,
+          "expected": 5,
+          "hit": 5,
+          "recall": 1.0,
+          "missed": [],
+          "bad_pin_refs": 0
+        }
+      ]
+    },
+    "A6": {
+      "ok": true,
+      "chips": 12,
+      "mutation_classes": 39,
+      "total_applicable": 429,
+      "total_detected": 429,
+      "total_code_matched": 429,
+      "false_positives": 0,
+      "detection_pct": 100.0,
+      "rows": [
+        {
+          "mpn": "2N7002",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "AMS1117-3.3",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "CH32V203C8T6",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "CH340C",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "ESP32-C3",
+          "classes_total": 39,
+          "classes_applicable": 38,
+          "classes_detected": 38,
+          "classes_code_matched": 38,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "ME6211C33M5G-N",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "MPU-6050",
+          "classes_total": 39,
+          "classes_applicable": 38,
+          "classes_detected": 38,
+          "classes_code_matched": 38,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "STM32F103RCT6",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "STM32F103VET6",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "USBLC6-2SC6",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "W25Q64JVSSIQ",
+          "classes_total": 39,
+          "classes_applicable": 35,
+          "classes_detected": 35,
+          "classes_code_matched": 35,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        },
+        {
+          "mpn": "W25Q64JVZPIQ",
+          "classes_total": 39,
+          "classes_applicable": 38,
+          "classes_detected": 38,
+          "classes_code_matched": 38,
+          "baseline_issues": 0,
+          "detected_pct": 100.0
+        }
+      ]
+    },
+    "A7": {
+      "ok": true,
+      "rows": [
+        {
+          "slug": "ch32v203-minimal",
+          "title": "CH32V203C8T6 最小系统（USB 5V → ME6211 3V3）",
+          "components": 15,
+          "nets": 11,
+          "nc_pins": 34,
+          "verified": true
+        },
+        {
+          "slug": "esp32-c3-flash",
+          "title": "ESP32-C3 + W25Q64 外部 Flash 系统（USB 5V → ME6211 3V3）",
+          "components": 14,
+          "nets": 16,
+          "nc_pins": 15,
+          "verified": true
+        },
+        {
+          "slug": "ch340c-usb-uart",
+          "title": "CH340C USB 转 UART 模块（USBLC6 ESD + V3 去耦）",
+          "components": 7,
+          "nets": 9,
+          "nc_pins": 8,
+          "verified": true
+        }
+      ]
+    },
+    "A8": {
+      "ok": true,
+      "provider_presets": [
+        "ark",
+        "dashscope",
+        "deepseek",
+        "moonshot",
+        "openai",
+        "zhipu"
+      ],
+      "preset_count": 6,
+      "no_key_degrades_to_rules": true,
+      "note": "多厂商 OpenAI 兼容端点（Bearer + /chat/completions）；无 API Key 自动降级为确定性表格/手工审阅路径；mock HTTP 端到端测试见 tests/test_llm.py"
+    },
+    "A9": {
+      "ok": false,
+      "status": "pending-publication",
+      "artifacts": {
+        "readme": true,
+        "docs_research": true,
+        "video_script": true,
+        "license": true
+      },
+      "note": "公开仓库/赛事话题/演示视频/≥3 位真实用户反馈需在报名与发布阶段完成"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+Chip2Lib 芯库 — 第三方致谢与许可说明
+====================================
+
+1. easyeda-eprj3-skill (MIT License)
+   来源：用于生成/校验嘉立创 EDA 专业版 .eprj3 工程的社区技能包。
+   本仓库在 `src/chip2lib/templates/symbol_templates/` 下内置了其预置符号/封装模板
+   （GND / VCC / PORT_BI / RES / CAP / R0603 / C0603 的 JSON 模板），并参考其文件格式约定。
+   原项目版权归其作者所有，按 MIT License 分发。
+
+2. 芯片数据手册
+   `datasheets/*.pdf` 来自立创商城（LCSC）公开数据手册链接，仅用于本开源项目的抽取基准
+   与可复现验证；版权归各芯片原厂（WCH / Espressif / Microne / STMicroelectronics /
+   Bosch Sensortec / Winbond / Diodes / AMS 等）所有。
+
+3. 官方参考工程
+   `references/official-4layer-badge/` 来自嘉立创 EDA 专业版官方示例（四层板徽章），
+   仅用于格式核对与封装/符号逐项比对（benchmark A2），不随发行包再分发。
+
+4. 依赖库
+   pydantic (MIT)、PyYAML (MIT)、PyMuPDF (AGPL-3.0 / 商业双许可)、Typer (MIT)、pytest (MIT)。
+   PyMuPDF 仅作为运行时 PDF 文本读取库使用；如需闭源分发请替换为 PDF 解析后端或遵循其许可。
+
+Chip2Lib 本体代码以 MIT License 发布，见 LICENSE。

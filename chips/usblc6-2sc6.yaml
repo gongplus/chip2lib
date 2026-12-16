@@ -1,0 +1,102 @@
+mpn: USBLC6-2SC6
+manufacturer: STMicroelectronics
+lcsc: C7519
+category: ESD 保护
+description: Very low capacitance ESD protection for USB 2.0 data lines + VBUS, SOT-23-6L
+datasheet:
+  file: datasheets/usblc6-2sc6.pdf
+  sha256: 8ba7ab4ec1781b7f6052f5999a2304bd611c0ed2b5e8f36ffa5092552932a42e
+  pages: 14
+  title: USBLC6-2 ESD Protection Datasheet Doc ID 11265 Rev 5 (ST)
+  url: https://datasheet.lcsc.com/datasheet/pdf/0d3a2ab954b34651a0695e7ccf534db0.pdf?productCode=C7519
+  lcsc: C7519
+  vendor: ST
+package:
+  name: SOT-23-6
+  family: sot23
+  pin_count: 6
+  pitch: 0.95
+  body_w: 2.9
+  body_l: 1.6
+  lead_span: 2.8
+  lead_width: 0.4
+  lead_length: 0.55
+  body_h: 1.25
+  thermal_pad: false
+  density: B
+  source: 'datasheet p12 Table 4 SOT23-6L: D 2.80-3.05, E 1.50-1.75, e 0.95, H 2.60-3.00, b 0.35-0.50, A 0.90-1.45'
+  cite:
+    page: 12
+    quote: Table 4 SOT23-6L dimensions e 0.95 H 2.60 3.00
+pins:
+- num: 1
+  name: I/O1
+  type: bidirectional
+  desc: ESD protection data line 1 (flow-through with pin 6)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 1-6 I/O1, 2 GND, 5 VBUS, 3-4 I/O2'
+- num: 2
+  name: GND
+  type: power_in
+  desc: Ground
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 2 GND'
+- num: 3
+  name: I/O2
+  type: bidirectional
+  desc: ESD protection data line 2 (flow-through with pin 4)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 3-4 I/O2'
+- num: 4
+  name: I/O2
+  type: bidirectional
+  desc: ESD protection data line 2 (flow-through with pin 3)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 3-4 I/O2'
+- num: 5
+  name: VBUS
+  type: power_in
+  desc: VBUS ESD protection / supply rail
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 5 VBUS'
+- num: 6
+  name: I/O1
+  type: bidirectional
+  desc: ESD protection data line 1 (flow-through with pin 1)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 'Figure 1. Functional diagram (top view): 1-6 I/O1'
+operating:
+  vdd_max: 5.25
+  vdd_nominal: 5.0
+  temp_min: -40.0
+  temp_max: 125.0
+  units: V
+abs_max:
+  VPP: IEC 61000-4-2 ±15 kV (air/contact)
+  Tj: -40 to 125 °C
+features:
+- 2 data-line ESD protection + VBUS
+- 3.5pF max line capacitance
+- IEC 61000-4-2 level 4
+reviewed: true
+extracted_by: manual-review(LLM-fallback capable)
+confidence: 0.99
+notes: 图注型/合并单元格表格引脚表：人工复核自数据手册（每条引脚带页码与原文引用）。

@@ -1,0 +1,11 @@
+mpn: 2N7002
+package: SOT-23-3
+rules:
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：VDS: 60 V；VGS: ±20 V；ID: 115 mA；PD: 225 mW'
+  tags:
+  - power:absmax
+  cite: null

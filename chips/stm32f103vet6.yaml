@@ -1,0 +1,1655 @@
+mpn: STM32F103VET6
+manufacturer: STMicroelectronics
+lcsc: C8308
+category: MCU
+description: ARM Cortex-M3 MCU @72MHz, 512KB Flash, 64KB SRAM, USB/CAN/FSMC, LQFP-100
+datasheet:
+  file: datasheets/stm32f103vet6.pdf
+  sha256: c61db5e362b62f2fa8307d6bd07728e8a6adab0f453653aa7eace4b1cfc848bc
+  pages: 143
+  title: STM32F103xC/D/E Datasheet DS5792 Rev 13 (ST)
+  url: https://datasheet.lcsc.com/datasheet/pdf/870b3424bc8f4e81a604b44fa4aff4a8.pdf?productCode=C8308
+  lcsc: C8308
+  vendor: ST
+package:
+  name: LQFP-100
+  family: qfp
+  pin_count: 100
+  pitch: 0.5
+  body_w: 14.0
+  body_l: 14.0
+  lead_span: 16.0
+  lead_width: 0.22
+  lead_length: 0.6
+  body_h: 1.6
+  thermal_pad: false
+  density: B
+  source: 'datasheet p126 Table 72 LQFP100 14x14mm: D/E=16.00, D1/E1=14.00, b=0.22 typ, A=1.600 max'
+  cite:
+    page: 126
+    quote: LQFP100 - 14 x 14 mm 100 pin low-profile quad flat package
+pins:
+- num: 1
+  name: PE2
+  type: bidirectional
+  desc: FT PE2 TRACECK/FSMC_A23
+  func:
+  - FSMC_A23
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12000274658203
+    - 238.53781127929688
+    - 501.2453918457031
+    - 247.4434814453125
+    quote: FT PE2 TRACECK/FSMC_A23
+- num: 2
+  name: PE3
+  type: bidirectional
+  desc: FT PE3 TRACED0/FSMC_A19
+  func:
+  - FSMC_A19
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12000274658203
+    - 254.55764770507812
+    - 501.241455078125
+    - 263.46331787109375
+    quote: FT PE3 TRACED0/FSMC_A19
+- num: 3
+  name: PE4
+  type: bidirectional
+  desc: FT PE4 TRACED1/FSMC_A20
+  func:
+  - FSMC_A20
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12000274658203
+    - 270.5774841308594
+    - 501.2645568847656
+    - 279.483154296875
+    quote: FT PE4 TRACED1/FSMC_A20
+- num: 4
+  name: PE5
+  type: bidirectional
+  desc: FT PE5 TRACED2/FSMC_A21
+  func:
+  - FSMC_A21
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12000274658203
+    - 286.5375061035156
+    - 501.2645568847656
+    - 295.44317626953125
+    quote: FT PE5 TRACED2/FSMC_A21
+- num: 5
+  name: PE6
+  type: bidirectional
+  desc: FT PE6 TRACED3/FSMC_A22
+  func:
+  - FSMC_A22
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12000274658203
+    - 302.5573425292969
+    - 501.241455078125
+    - 311.4630126953125
+    quote: FT PE6 TRACED3/FSMC_A22
+- num: 6
+  name: VBAT
+  type: power_in
+  desc: VBAT
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.87980651855469
+    - 318.5771789550781
+    - 501.25762939453125
+    - 329.1216735839844
+    quote: VBAT
+- num: 7
+  name: PC13-TAMPER-RTC
+  type: bidirectional
+  desc: PC13(6) -TAMPER-RTC
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 195.12005615234375
+    - 334.5378112792969
+    - 253.2064666748047
+    - 353.4631652832031
+    quote: PC13(6) -TAMPER-RTC
+- num: 8
+  name: PC14-OSC32_IN
+  type: bidirectional
+  desc: PC14(6) OSC32_IN
+  func:
+  - OSC32_IN
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 212.8199462890625
+    - 360.5771789550781
+    - 235.5134735107422
+    - 379.44268798828125
+    quote: PC14(6) OSC32_IN
+- num: 9
+  name: PC15-OSC32_OUT
+  type: bidirectional
+  desc: PC15(6) OSC32_OUT
+  func:
+  - OSC32_OUT
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 212.82017517089844
+    - 386.5571594238281
+    - 235.51370239257812
+    - 405.4825134277344
+    quote: PC15(6) OSC32_OUT
+- num: 10
+  name: VSS_5
+  type: power_in
+  desc: VSS_5
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.87991333007812
+    - 508.5971984863281
+    - 501.25762939453125
+    - 519.1416625976562
+    quote: VSS_5
+- num: 11
+  name: VDD_5
+  type: power_in
+  desc: VDD_5
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.88015747070312
+    - 524.5576782226562
+    - 501.25762939453125
+    - 535.1615600585938
+    quote: VDD_5
+- num: 12
+  name: OSC_IN
+  type: input
+  desc: OSC_IN
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.8801498413086
+    - 620.55712890625
+    - 501.2433166503906
+    - 629.4628295898438
+    quote: OSC_IN
+- num: 13
+  name: OSC_OUT
+  type: output
+  desc: OSC_OUT
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.12034606933594
+    - 636.5770263671875
+    - 501.2320861816406
+    - 645.4827270507812
+    quote: OSC_OUT
+- num: 14
+  name: NRST
+  type: bidirectional
+  desc: NRST
+  func: []
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 72.30069732666016
+    - 652.5968627929688
+    - 501.24560546875
+    - 661.5025634765625
+    quote: NRST
+- num: 15
+  name: PC0
+  type: bidirectional
+  desc: PC0 ADC123_IN10
+  func:
+  - ADC123_IN10
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.88095092773438
+    - 668.556884765625
+    - 501.2320251464844
+    - 677.4625854492188
+    quote: PC0 ADC123_IN10
+- num: 16
+  name: PC1
+  type: bidirectional
+  desc: PC1 ADC123_IN11
+  func:
+  - ADC123_IN11
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.88095092773438
+    - 684.5767211914062
+    - 501.2135925292969
+    - 693.482421875
+    quote: PC1 ADC123_IN11
+- num: 17
+  name: PC2
+  type: bidirectional
+  desc: PC2 ADC123_IN12
+  func:
+  - ADC123_IN12
+  nc: false
+  cite:
+    page: 31
+    bbox:
+    - 71.88095092773438
+    - 700.5965576171875
+    - 501.2303771972656
+    - 709.5022583007812
+    quote: PC2 ADC123_IN12
+- num: 18
+  name: PC3
+  type: bidirectional
+  desc: PC3 ADC123_IN13
+  func:
+  - ADC123_IN13
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 71.87999725341797
+    - 234.8438720703125
+    - 501.24200439453125
+    - 245.4635009765625
+    quote: PC3 ADC123_IN13
+- num: 19
+  name: VSSA
+  type: power_in
+  desc: VSSA
+  func: []
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 72.7799072265625
+    - 252.57766723632812
+    - 501.25762939453125
+    - 263.1216735839844
+    quote: VSSA
+- num: 20
+  name: VREF-
+  type: power_in
+  desc: VREF
+  func: []
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 72.12033081054688
+    - 268.5376892089844
+    - 501.25762939453125
+    - 279.1416320800781
+    quote: VREF
+- num: 21
+  name: VREF+
+  type: power_in
+  desc: VREF+
+  func: []
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 116.28004455566406
+    - 284.5575256347656
+    - 125.5783462524414
+    - 300.1416320800781
+    quote: VREF+
+- num: 22
+  name: VDDA
+  type: power_in
+  desc: VDDA --WKUP/USART2_CTS(9)
+  func:
+  - USART2_CTS
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 71.39974975585938
+    - 310.5376892089844
+    - 501.25762939453125
+    - 335.4632263183594
+    quote: VDDA --WKUP/USART2_CTS(9)
+- num: 23
+  name: PA0-WKUP
+  type: bidirectional
+  desc: ADC123_IN0 -PA0 -TIM2_CH1_ETR TIM5_CH1/TIM8_ETR
+  func:
+  - ADC123_IN0
+  - TIM2_CH1_ETR
+  - TIM5_CH1
+  - TIM8_ETR
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 390.9599914550781
+    - 336.57781982421875
+    - 438.0531005859375
+    - 365.4630126953125
+    quote: ADC123_IN0 -PA0 -TIM2_CH1_ETR TIM5_CH1/TIM8_ETR
+- num: 24
+  name: PA1
+  type: bidirectional
+  desc: USART2_RTS(9) -PA1 ADC123_IN1/-TIM5_CH2/TIM2_CH2(9)
+  func:
+  - USART2_RTS
+  - ADC123_IN1
+  - TIM5_CH2
+  - TIM2_CH2
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 384.71966552734375
+    - 370.80389404296875
+    - 444.1966857910156
+    - 401.4631652832031
+    quote: USART2_RTS(9) -PA1 ADC123_IN1/-TIM5_CH2/TIM2_CH2(9)
+- num: 25
+  name: PA2
+  type: bidirectional
+  desc: USART2_TX(9)/TIM5_CH3 -PA2 ADC123_IN2/-(9) TIM2_CH3
+  func:
+  - USART2_TX
+  - TIM5_CH3
+  - ADC123_IN2
+  - TIM2_CH3
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 367.139892578125
+    - 406.80389404296875
+    - 461.8703918457031
+    - 437.4630126953125
+    quote: USART2_TX(9)/TIM5_CH3 -PA2 ADC123_IN2/-(9) TIM2_CH3
+- num: 26
+  name: PA3
+  type: bidirectional
+  desc: USART2_RX(9)/TIM5_CH4 -PA3 -ADC123_IN3/TIM2_CH4(9)
+  func:
+  - USART2_RX
+  - TIM5_CH4
+  - ADC123_IN3
+  - TIM2_CH4
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 366.6603088378906
+    - 442.80389404296875
+    - 462.2912902832031
+    - 463.4433288574219
+    quote: USART2_RX(9)/TIM5_CH4 -PA3 -ADC123_IN3/TIM2_CH4(9)
+- num: 27
+  name: VSS_4
+  type: power_in
+  desc: VSS_4
+  func: []
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 71.639404296875
+    - 470.5576477050781
+    - 501.25762939453125
+    - 481.1016540527344
+    quote: VSS_4
+- num: 28
+  name: VDD_4
+  type: power_in
+  desc: VDD_4
+  func: []
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 72.29989624023438
+    - 486.57763671875
+    - 501.25762939453125
+    - 497.12164306640625
+    quote: VDD_4
+- num: 29
+  name: PA4
+  type: bidirectional
+  desc: SPI1_NSS(9)/-PA4 USART2_CK(9) -DAC_OUT1/ADC12_IN4
+  func:
+  - SPI1_NSS
+  - USART2_CK
+  - DAC_OUT1
+  - ADC12_IN4
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 390.3603820800781
+    - 500.82391357421875
+    - 438.59844970703125
+    - 531.483154296875
+    quote: SPI1_NSS(9)/-PA4 USART2_CK(9) -DAC_OUT1/ADC12_IN4
+- num: 30
+  name: PA5
+  type: bidirectional
+  desc: SPI1_SCK(9) -PA5 -DAC_OUT2 ADC12_IN5
+  func:
+  - SPI1_SCK
+  - DAC_OUT2
+  - ADC12_IN5
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 391.5007019042969
+    - 536.8239135742188
+    - 437.53643798828125
+    - 557.4634399414062
+    quote: SPI1_SCK(9) -PA5 -DAC_OUT2 ADC12_IN5
+- num: 31
+  name: PA6
+  type: bidirectional
+  desc: SPI1_MISO(9) -PA6 TIM8_BKIN/ADC12_IN6 TIM1_BKIN TIM3_CH1(9)
+  func:
+  - SPI1_MISO
+  - TIM8_BKIN
+  - ADC12_IN6
+  - TIM1_BKIN
+  - TIM3_CH1
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 389.46026611328125
+    - 562.8638916015625
+    - 439.4566955566406
+    - 593.4631958007812
+    quote: SPI1_MISO(9) -PA6 TIM8_BKIN/ADC12_IN6 TIM1_BKIN TIM3_CH1(9)
+- num: 32
+  name: PA7
+  type: bidirectional
+  desc: SPI1_MOSI(9)/-PA7 TIM8_CH1N/ADC12_IN7 TIM1_CH1N TIM3_CH2(9)
+  func:
+  - SPI1_MOSI
+  - TIM8_CH1N
+  - ADC12_IN7
+  - TIM1_CH1N
+  - TIM3_CH2
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 388.3797607421875
+    - 598.8638916015625
+    - 440.6384582519531
+    - 629.4630126953125
+    quote: SPI1_MOSI(9)/-PA7 TIM8_CH1N/ADC12_IN7 TIM1_CH1N TIM3_CH2(9)
+- num: 33
+  name: PC4
+  type: bidirectional
+  desc: PC4 ADC12_IN14
+  func:
+  - ADC12_IN14
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 72.779541015625
+    - 636.57763671875
+    - 501.236083984375
+    - 645.4833374023438
+    quote: PC4 ADC12_IN14
+- num: 34
+  name: PC5
+  type: bidirectional
+  desc: PC5 ADC12_IN15
+  func:
+  - ADC12_IN15
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 72.11959838867188
+    - 652.5974731445312
+    - 501.24481201171875
+    - 661.503173828125
+    quote: PC5 ADC12_IN15
+- num: 35
+  name: PB0
+  type: bidirectional
+  desc: ADC12_IN8/TIM3_CH3 -PB0 TIM1_CH2N TIM8_CH2N
+  func:
+  - ADC12_IN8
+  - TIM3_CH3
+  - TIM1_CH2N
+  - TIM8_CH2N
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 372.7190246582031
+    - 668.5574951171875
+    - 456.223388671875
+    - 687.4828491210938
+    quote: ADC12_IN8/TIM3_CH3 -PB0 TIM1_CH2N TIM8_CH2N
+- num: 36
+  name: PB1
+  type: bidirectional
+  desc: ADC12_IN9/TIM3_CH4(9) -PB1 TIM1_CH3N TIM8_CH3N
+  func:
+  - ADC12_IN9
+  - TIM3_CH4
+  - TIM1_CH3N
+  - TIM8_CH3N
+  nc: false
+  cite:
+    page: 32
+    bbox:
+    - 368.8191833496094
+    - 692.8239135742188
+    - 460.1570739746094
+    - 713.4634399414062
+    quote: ADC12_IN9/TIM3_CH4(9) -PB1 TIM1_CH3N TIM8_CH3N
+- num: 37
+  name: PB2
+  type: bidirectional
+  desc: FT PB2/BOOT1
+  func: []
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.77999877929688
+    - 236.55783081054688
+    - 501.23260498046875
+    - 245.4635009765625
+    quote: FT PB2/BOOT1
+- num: 38
+  name: PE7
+  type: bidirectional
+  desc: FT PE7 FSMC_D4 TIM1_ETR
+  func:
+  - FSMC_D4
+  - TIM1_ETR
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.40132904052734
+    - 396.5771484375
+    - 519.2565307617188
+    - 405.4828186035156
+    quote: FT PE7 FSMC_D4 TIM1_ETR
+- num: 39
+  name: PE8
+  type: bidirectional
+  desc: FT PE8 FSMC_D5 TIM1_CH1N
+  func:
+  - FSMC_D5
+  - TIM1_CH1N
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.54167175292969
+    - 412.5371398925781
+    - 522.1005249023438
+    - 421.44281005859375
+    quote: FT PE8 FSMC_D5 TIM1_CH1N
+- num: 40
+  name: PE9
+  type: bidirectional
+  desc: FT PE9 FSMC_D6 TIM1_CH1
+  func:
+  - FSMC_D6
+  - TIM1_CH1
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.1219253540039
+    - 428.5569763183594
+    - 519.2149658203125
+    - 437.462646484375
+    quote: FT PE9 FSMC_D6 TIM1_CH1
+- num: 41
+  name: PE10
+  type: bidirectional
+  desc: FT PE10 FSMC_D7 TIM1_CH2N
+  func:
+  - FSMC_D7
+  - TIM1_CH2N
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.78030395507812
+    - 476.5576477050781
+    - 522.0989379882812
+    - 485.46331787109375
+    quote: FT PE10 FSMC_D7 TIM1_CH2N
+- num: 42
+  name: PE11
+  type: bidirectional
+  desc: FT PE11 FSMC_D8 TIM1_CH2
+  func:
+  - FSMC_D8
+  - TIM1_CH2
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.88015747070312
+    - 492.5774841308594
+    - 519.1918334960938
+    - 501.483154296875
+    quote: FT PE11 FSMC_D8 TIM1_CH2
+- num: 43
+  name: PE12
+  type: bidirectional
+  desc: FT PE12 FSMC_D9 TIM1_CH3N
+  func:
+  - FSMC_D9
+  - TIM1_CH3N
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.78030395507812
+    - 508.5973205566406
+    - 522.1285400390625
+    - 517.5029907226562
+    quote: FT PE12 FSMC_D9 TIM1_CH3N
+- num: 44
+  name: PE13
+  type: bidirectional
+  desc: FT PE13 FSMC_D10 TIM1_CH3
+  func:
+  - FSMC_D10
+  - TIM1_CH3
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.120361328125
+    - 524.5572509765625
+    - 519.2318115234375
+    - 533.4629516601562
+    quote: FT PE13 FSMC_D10 TIM1_CH3
+- num: 45
+  name: PE14
+  type: bidirectional
+  desc: FT PE14 FSMC_D11 TIM1_CH4
+  func:
+  - FSMC_D11
+  - TIM1_CH4
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 72.54010772705078
+    - 540.5771484375
+    - 519.208740234375
+    - 549.4828491210938
+    quote: FT PE14 FSMC_D11 TIM1_CH4
+- num: 46
+  name: PE15
+  type: bidirectional
+  desc: FT PE15 FSMC_D12 TIM1_BKIN
+  func:
+  - FSMC_D12
+  - TIM1_BKIN
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.39976501464844
+    - 556.596923828125
+    - 520.5396728515625
+    - 565.5026245117188
+    quote: FT PE15 FSMC_D12 TIM1_BKIN
+- num: 47
+  name: PB10
+  type: bidirectional
+  desc: FT PB10 I2C2_SCL/USART3_TX(9) TIM2_CH3
+  func:
+  - I2C2_SCL
+  - USART3_TX
+  - TIM2_CH3
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.39976501464844
+    - 570.8439331054688
+    - 519.2423706054688
+    - 581.4634399414062
+    quote: FT PB10 I2C2_SCL/USART3_TX(9) TIM2_CH3
+- num: 48
+  name: PB11
+  type: bidirectional
+  desc: I2C2_SDA/USART3_RX(9) FT PB11 TIM2_CH4
+  func:
+  - I2C2_SDA
+  - USART3_RX
+  - TIM2_CH4
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 69.179931640625
+    - 586.8638916015625
+    - 519.2423706054688
+    - 597.4834594726562
+    quote: I2C2_SDA/USART3_RX(9) FT PB11 TIM2_CH4
+- num: 49
+  name: VSS_1
+  type: power_in
+  desc: VSS_1
+  func: []
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.88037109375
+    - 604.59765625
+    - 501.25762939453125
+    - 615.1416625976562
+    quote: VSS_1
+- num: 50
+  name: VDD_1
+  type: power_in
+  desc: VDD_1
+  func: []
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 71.63992309570312
+    - 620.5577392578125
+    - 501.25762939453125
+    - 631.1616821289062
+    quote: VDD_1
+- num: 51
+  name: PB12
+  type: bidirectional
+  desc: SPI2_NSS/I2S2_WS/I2C2_SMBA/FT PB12 -USART3_CK(9)/TIM1_BKIN(9)
+  func:
+  - SPI2_NSS
+  - I2S2_WS
+  - I2C2_SMBA
+  - USART3_CK
+  - TIM1_BKIN
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 376.25970458984375
+    - 636.57763671875
+    - 452.7017517089844
+    - 675.483154296875
+    quote: SPI2_NSS/I2S2_WS/I2C2_SMBA/FT PB12 -USART3_CK(9)/TIM1_BKIN(9)
+- num: 52
+  name: PB13
+  type: bidirectional
+  desc: SPI2_SCK/I2S2_CK FT PB13 USART3_CTS(9)/-TIM1_CH1N
+  func:
+  - SPI2_SCK
+  - I2S2_CK
+  - USART3_CTS
+  - TIM1_CH1N
+  nc: false
+  cite:
+    page: 33
+    bbox:
+    - 378.2998962402344
+    - 682.59765625
+    - 450.7613525390625
+    - 711.483154296875
+    quote: SPI2_SCK/I2S2_CK FT PB13 USART3_CTS(9)/-TIM1_CH1N
+- num: 53
+  name: PB14
+  type: bidirectional
+  desc: SPI2_MISO/TIM1_CH2N FT PB14 -USART3_RTS(9)/
+  func:
+  - SPI2_MISO
+  - TIM1_CH2N
+  - USART3_RTS
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 370.0798645019531
+    - 236.55734252929688
+    - 458.94586181640625
+    - 255.48345947265625
+    quote: SPI2_MISO/TIM1_CH2N FT PB14 -USART3_RTS(9)/
+- num: 54
+  name: PB15
+  type: bidirectional
+  desc: SPI2_MOSI/I2S2_SD FT PB15 -TIM1_CH3N(9)/
+  func:
+  - SPI2_MOSI
+  - I2S2_SD
+  - TIM1_CH3N
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 376.2596740722656
+    - 262.5378112792969
+    - 452.70172119140625
+    - 281.4635009765625
+    quote: SPI2_MOSI/I2S2_SD FT PB15 -TIM1_CH3N(9)/
+- num: 55
+  name: PD8
+  type: bidirectional
+  desc: FT PD8 FSMC_D13 USART3_TX
+  func:
+  - FSMC_D13
+  - USART3_TX
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 72.53970336914062
+    - 288.5776672363281
+    - 522.9715576171875
+    - 297.48333740234375
+    quote: FT PD8 FSMC_D13 USART3_TX
+- num: 56
+  name: PD9
+  type: bidirectional
+  desc: FT PD9 FSMC_D14 USART3_RX
+  func:
+  - FSMC_D14
+  - USART3_RX
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 72.11995697021484
+    - 304.5376892089844
+    - 523.3546752929688
+    - 313.443359375
+    quote: FT PD9 FSMC_D14 USART3_RX
+- num: 57
+  name: PD10
+  type: bidirectional
+  desc: FT PD10 FSMC_D15 USART3_CK
+  func:
+  - FSMC_D15
+  - USART3_CK
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 72.77989959716797
+    - 320.5575256347656
+    - 523.35546875
+    - 329.46319580078125
+    quote: FT PD10 FSMC_D15 USART3_CK
+- num: 58
+  name: PD11
+  type: bidirectional
+  desc: FT PD11 FSMC_A16 USART3_CTS
+  func:
+  - FSMC_A16
+  - USART3_CTS
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 71.87975311279297
+    - 336.5773620605469
+    - 525.8468017578125
+    - 345.4830322265625
+    quote: FT PD11 FSMC_A16 USART3_CTS
+- num: 59
+  name: PD12
+  type: bidirectional
+  desc: TIM4_CH1/FT PD12 FSMC_A17 USART3_RTS
+  func:
+  - TIM4_CH1
+  - FSMC_A17
+  - USART3_RTS
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 478.3793640136719
+    - 352.5373840332031
+    - 521.4625854492188
+    - 371.4627380371094
+    quote: TIM4_CH1/FT PD12 FSMC_A17 USART3_RTS
+- num: 60
+  name: PD13
+  type: bidirectional
+  desc: FT PD13 FSMC_A18 TIM4_CH2
+  func:
+  - FSMC_A18
+  - TIM4_CH2
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 69.83926391601562
+    - 378.576904296875
+    - 519.2153930664062
+    - 387.4825744628906
+    quote: FT PD13 FSMC_A18 TIM4_CH2
+- num: 61
+  name: PD14
+  type: bidirectional
+  desc: FT PD14 FSMC_D0 TIM4_CH3
+  func:
+  - FSMC_D0
+  - TIM4_CH3
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 70.13970947265625
+    - 426.57763671875
+    - 519.2109985351562
+    - 435.4833068847656
+    quote: FT PD14 FSMC_D0 TIM4_CH3
+- num: 62
+  name: PD15
+  type: bidirectional
+  desc: FT PD15 FSMC_D1 TIM4_CH4
+  func:
+  - FSMC_D1
+  - TIM4_CH4
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 69.83966064453125
+    - 442.5376281738281
+    - 519.21337890625
+    - 451.44329833984375
+    quote: FT PD15 FSMC_D1 TIM4_CH4
+- num: 63
+  name: PC6
+  type: bidirectional
+  desc: I2S2_MCK/FT PC6 TIM3_CH1 TIM8_CH1/SDIO_D6
+  func:
+  - I2S2_MCK
+  - TIM3_CH1
+  - TIM8_CH1
+  - SDIO_D6
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 394.079833984375
+    - 602.5578002929688
+    - 434.9949035644531
+    - 621.483154296875
+    quote: I2S2_MCK/FT PC6 TIM3_CH1 TIM8_CH1/SDIO_D6
+- num: 64
+  name: PC7
+  type: bidirectional
+  desc: I2S3_MCK/FT PC7 TIM3_CH2 TIM8_CH2/SDIO_D7
+  func:
+  - I2S3_MCK
+  - TIM3_CH2
+  - TIM8_CH2
+  - SDIO_D7
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 394.079833984375
+    - 628.5965576171875
+    - 434.9949035644531
+    - 647.4620971679688
+    quote: I2S3_MCK/FT PC7 TIM3_CH2 TIM8_CH2/SDIO_D7
+- num: 65
+  name: PC8
+  type: bidirectional
+  desc: FT PC8 TIM8_CH3/SDIO_D0 TIM3_CH3
+  func:
+  - TIM8_CH3
+  - SDIO_D0
+  - TIM3_CH3
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 70.37991333007812
+    - 654.5762329101562
+    - 519.2064819335938
+    - 663.48193359375
+    quote: FT PC8 TIM8_CH3/SDIO_D0 TIM3_CH3
+- num: 66
+  name: PC9
+  type: bidirectional
+  desc: FT PC9 TIM8_CH4/SDIO_D1 TIM3_CH4
+  func:
+  - TIM8_CH4
+  - SDIO_D1
+  - TIM3_CH4
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 70.13971710205078
+    - 670.5960693359375
+    - 519.2244873046875
+    - 679.5017700195312
+    quote: FT PC9 TIM8_CH4/SDIO_D1 TIM3_CH4
+- num: 67
+  name: PA8
+  type: bidirectional
+  desc: USART1_CK/FT PA8 -TIM1_CH1(9)/MCO
+  func:
+  - USART1_CK
+  - TIM1_CH1
+  nc: false
+  cite:
+    page: 34
+    bbox:
+    - 389.9398193359375
+    - 686.5560913085938
+    - 439.1492614746094
+    - 705.4834594726562
+    quote: USART1_CK/FT PA8 -TIM1_CH1(9)/MCO
+- num: 68
+  name: PA9
+  type: bidirectional
+  desc: USART1_TX(9)/FT PA9 -TIM1_CH2(9)
+  func:
+  - USART1_TX
+  - TIM1_CH2
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 386.4604187011719
+    - 234.8438720703125
+    - 442.5584411621094
+    - 255.48321533203125
+    quote: USART1_TX(9)/FT PA9 -TIM1_CH2(9)
+- num: 69
+  name: PA10
+  type: bidirectional
+  desc: USART1_RX(9)/FT PA10 -TIM1_CH3(9)
+  func:
+  - USART1_RX
+  - TIM1_CH3
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 385.9798889160156
+    - 260.82391357421875
+    - 442.97845458984375
+    - 281.46307373046875
+    quote: USART1_RX(9)/FT PA10 -TIM1_CH3(9)
+- num: 70
+  name: PA11
+  type: bidirectional
+  desc: USART1_CTS/USBDM FT PA11 -CAN_RX(9)/TIM1_CH4(9)
+  func:
+  - USART1_CTS
+  - CAN_RX
+  - TIM1_CH4
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 373.0195617675781
+    - 288.5771179199219
+    - 455.93170166015625
+    - 307.443359375
+    quote: USART1_CTS/USBDM FT PA11 -CAN_RX(9)/TIM1_CH4(9)
+- num: 71
+  name: PA12
+  type: bidirectional
+  desc: USART1_RTS/USBDP/FT PA12 -CAN_TX(9)/TIM1_ETR(9)
+  func:
+  - USART1_RTS
+  - CAN_TX
+  - TIM1_ETR
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 372.66021728515625
+    - 314.5566711425781
+    - 456.30584716796875
+    - 333.4834899902344
+    quote: USART1_RTS/USBDP/FT PA12 -CAN_TX(9)/TIM1_ETR(9)
+- num: 72
+  name: PA13
+  type: bidirectional
+  desc: FT JTMS-SWDIO -PA13
+  func:
+  - JTMS
+  - SWDIO
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.84017944335938
+    - 340.5378723144531
+    - 509.3403015136719
+    - 349.44354248046875
+    quote: FT JTMS-SWDIO -PA13
+- num: 73
+  name: PIN73
+  type: unspecified
+  desc: connected
+  func: []
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.95987701416016
+    - 356.5577087402344
+    - 501.23583984375
+    - 365.46337890625
+    quote: connected
+- num: 74
+  name: VSS_2
+  type: power_in
+  desc: VSS_2
+  func: []
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 71.63966369628906
+    - 372.5775451660156
+    - 501.25762939453125
+    - 383.12164306640625
+    quote: VSS_2
+- num: 75
+  name: VDD_2
+  type: power_in
+  desc: VDD_2
+  func: []
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 72.29989624023438
+    - 388.5378112792969
+    - 501.25762939453125
+    - 399.14166259765625
+    quote: VDD_2
+- num: 76
+  name: PA14
+  type: bidirectional
+  desc: FT JTCK-SWCLK -PA14
+  func:
+  - JTCK
+  - SWCLK
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 70.13970947265625
+    - 404.5576477050781
+    - 509.3533630371094
+    - 413.46331787109375
+    quote: FT JTCK-SWCLK -PA14
+- num: 77
+  name: PA15
+  type: bidirectional
+  desc: TIM2_CH1_ET SPI3_NSS/FT JTDI R PA15/I2S3_WS SPI1_NSS
+  func:
+  - TIM2_CH1_ET
+  - SPI3_NSS
+  - JTDI
+  - I2S3_WS
+  - SPI1_NSS
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 473.27972412109375
+    - 420.5766906738281
+    - 526.5693359375
+    - 449.4634704589844
+    quote: TIM2_CH1_ET SPI3_NSS/FT JTDI R PA15/I2S3_WS SPI1_NSS
+- num: 78
+  name: PC10
+  type: bidirectional
+  desc: FT PC10 UART4_TX/SDIO_D2 USART3_TX
+  func:
+  - UART4_TX
+  - SDIO_D2
+  - USART3_TX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 70.13970947265625
+    - 456.57763671875
+    - 522.9617309570312
+    - 465.4833068847656
+    quote: FT PC10 UART4_TX/SDIO_D2 USART3_TX
+- num: 79
+  name: PC11
+  type: bidirectional
+  desc: FT PC11 UART4_RX/SDIO_D3 USART3_RX
+  func:
+  - UART4_RX
+  - SDIO_D3
+  - USART3_RX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.83966064453125
+    - 472.5376281738281
+    - 523.3173217773438
+    - 481.44329833984375
+    quote: FT PC11 UART4_RX/SDIO_D3 USART3_RX
+- num: 80
+  name: PC12
+  type: bidirectional
+  desc: FT PC12 UART5_TX/SDIO_CK USART3_CK
+  func:
+  - UART5_TX
+  - SDIO_CK
+  - USART3_CK
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.65930938720703
+    - 488.5574645996094
+    - 523.3317260742188
+    - 497.463134765625
+    quote: FT PC12 UART5_TX/SDIO_CK USART3_CK
+- num: 81
+  name: PD0
+  type: bidirectional
+  desc: OSC_IN(10) FSMC_D2(11) FT CAN_RX
+  func:
+  - OSC_IN
+  - FSMC_D2
+  - CAN_RX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.83966064453125
+    - 502.8638916015625
+    - 516.0908813476562
+    - 513.4835205078125
+    quote: OSC_IN(10) FSMC_D2(11) FT CAN_RX
+- num: 82
+  name: PD1
+  type: bidirectional
+  desc: FT OSC_OUT(10) FSMC_D3(11) CAN_TX
+  func:
+  - OSC_OUT
+  - FSMC_D3
+  - CAN_TX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 69.66015625
+    - 518.8239135742188
+    - 515.7281494140625
+    - 529.5033569335938
+    quote: FT OSC_OUT(10) FSMC_D3(11) CAN_TX
+- num: 83
+  name: PD2
+  type: bidirectional
+  desc: TIM3_ETR/UART5_RX FT PD2 -SDIO_CMD
+  func:
+  - TIM3_ETR
+  - UART5_RX
+  - SDIO_CMD
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 373.2596740722656
+    - 536.5576782226562
+    - 455.7456970214844
+    - 555.4830932617188
+    quote: TIM3_ETR/UART5_RX FT PD2 -SDIO_CMD
+- num: 84
+  name: PD3
+  type: bidirectional
+  desc: FT PD3 FSMC_CLK USART2_CTS
+  func:
+  - FSMC_CLK
+  - USART2_CTS
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 71.87979125976562
+    - 562.5972290039062
+    - 525.9224243164062
+    - 571.5029296875
+    quote: FT PD3 FSMC_CLK USART2_CTS
+- num: 85
+  name: PD4
+  type: bidirectional
+  desc: FT PD4 FSMC_NOE USART2_RTS
+  func:
+  - FSMC_NOE
+  - USART2_RTS
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 71.87979125976562
+    - 578.5572509765625
+    - 525.8085327148438
+    - 587.4629516601562
+    quote: FT PD4 FSMC_NOE USART2_RTS
+- num: 86
+  name: PD5
+  type: bidirectional
+  desc: FT PD5 FSMC_NWE USART2_TX
+  func:
+  - FSMC_NWE
+  - USART2_TX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 72.11998748779297
+    - 594.5770874023438
+    - 523.0266723632812
+    - 603.4827880859375
+    quote: FT PD5 FSMC_NWE USART2_TX
+- num: 87
+  name: PD6
+  type: bidirectional
+  desc: FT PD6 FSMC_NWAIT USART2_RX
+  func:
+  - FSMC_NWAIT
+  - USART2_RX
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 72.12033081054688
+    - 642.57763671875
+    - 523.357421875
+    - 651.4833374023438
+    quote: FT PD6 FSMC_NWAIT USART2_RX
+- num: 88
+  name: PD7
+  type: bidirectional
+  desc: FT PD7 FSMC_NE1/FSMC_NCE2 USART2_CK
+  func:
+  - FSMC_NE1
+  - FSMC_NCE2
+  - USART2_CK
+  nc: false
+  cite:
+    page: 35
+    bbox:
+    - 72.12033081054688
+    - 658.5974731445312
+    - 523.3359985351562
+    - 667.503173828125
+    quote: FT PD7 FSMC_NE1/FSMC_NCE2 USART2_CK
+- num: 89
+  name: PB3
+  type: bidirectional
+  desc: PB3/TRACES WO FT JTDO SPI3_SCK/I2S3_CK/TIM2_CH2/SPI1_SCK
+  func:
+  - JTDO
+  - SPI3_SCK
+  - I2S3_CK
+  - TIM2_CH2
+  - SPI1_SCK
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 475.08001708984375
+    - 348.577392578125
+    - 524.8626708984375
+    - 387.4826965332031
+    quote: PB3/TRACES WO FT JTDO SPI3_SCK/I2S3_CK/TIM2_CH2/SPI1_SCK
+- num: 90
+  name: PB4
+  type: bidirectional
+  desc: PB4/FT NJTRST SPI3_MISO TIM3_CH1 SPI1_MISO
+  func:
+  - NJTRST
+  - SPI3_MISO
+  - TIM3_CH1
+  - SPI1_MISO
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 490.2007751464844
+    - 394.5370178222656
+    - 509.74871826171875
+    - 423.483154296875
+    quote: PB4/FT NJTRST SPI3_MISO TIM3_CH1 SPI1_MISO
+- num: 91
+  name: PB5
+  type: bidirectional
+  desc: I2C1_SMBA/SPI3_MOSI TIM3_CH2/-PB5 I2S3_SD SPI1_MOSI
+  func:
+  - I2C1_SMBA
+  - SPI3_MOSI
+  - TIM3_CH2
+  - I2S3_SD
+  - SPI1_MOSI
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 369.1808776855469
+    - 430.5375061035156
+    - 521.4639892578125
+    - 449.4628601074219
+    quote: I2C1_SMBA/SPI3_MOSI TIM3_CH2/-PB5 I2S3_SD SPI1_MOSI
+- num: 92
+  name: PB6
+  type: bidirectional
+  desc: I2C1_SCL(9)/TIM4_CH1(9) FT PB6 USART1_TX
+  func:
+  - I2C1_SCL
+  - TIM4_CH1
+  - USART1_TX
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 71.88037109375
+    - 454.80389404296875
+    - 523.0005493164062
+    - 465.4834899902344
+    quote: I2C1_SCL(9)/TIM4_CH1(9) FT PB6 USART1_TX
+- num: 93
+  name: PB7
+  type: bidirectional
+  desc: I2C1_SDA(9)/FSMC_NADV FT PB7 USART1_RX/TIM4_CH2(9)
+  func:
+  - I2C1_SDA
+  - FSMC_NADV
+  - USART1_RX
+  - TIM4_CH2
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 363.71978759765625
+    - 470.82391357421875
+    - 464.86724853515625
+    - 491.4631652832031
+    quote: I2C1_SDA(9)/FSMC_NADV FT PB7 USART1_RX/TIM4_CH2(9)
+- num: 94
+  name: BOOT0
+  type: input
+  desc: BOOT0
+  func: []
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 71.87957763671875
+    - 498.5779724121094
+    - 501.21160888671875
+    - 507.483642578125
+    quote: BOOT0
+- num: 95
+  name: PB8
+  type: bidirectional
+  desc: I2C1_SCL/TIM4_CH3(9)/SDIO_D4 FT PB8 CAN_RX
+  func:
+  - I2C1_SCL
+  - TIM4_CH3
+  - SDIO_D4
+  - CAN_RX
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 480.420166015625
+    - 514.5974731445312
+    - 519.5300903320312
+    - 533.4630126953125
+    quote: I2C1_SCL/TIM4_CH3(9)/SDIO_D4 FT PB8 CAN_RX
+- num: 96
+  name: PB9
+  type: bidirectional
+  desc: I2C1_SDA/FT PB9 TIM4_CH4(9)/SDIO_D5 CAN_TX
+  func:
+  - I2C1_SDA
+  - TIM4_CH4
+  - SDIO_D5
+  - CAN_TX
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 478.8600769042969
+    - 540.5774536132812
+    - 521.0886840820312
+    - 559.5028686523438
+    quote: I2C1_SDA/FT PB9 TIM4_CH4(9)/SDIO_D5 CAN_TX
+- num: 97
+  name: PE0
+  type: bidirectional
+  desc: FT PE0 TIM4_ETR/FSMC_NBL0
+  func:
+  - TIM4_ETR
+  - FSMC_NBL0
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 72.12026977539062
+    - 566.55712890625
+    - 501.2488098144531
+    - 575.4628295898438
+    quote: FT PE0 TIM4_ETR/FSMC_NBL0
+- num: 98
+  name: PE1
+  type: bidirectional
+  desc: FT PE1 FSMC_NBL1
+  func:
+  - FSMC_NBL1
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 72.12026977539062
+    - 582.5769653320312
+    - 501.2647705078125
+    - 591.482666015625
+    quote: FT PE1 FSMC_NBL1
+- num: 99
+  name: VSS_3
+  type: power_in
+  desc: VSS_3
+  func: []
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 72.12026977539062
+    - 598.5968017578125
+    - 501.25762939453125
+    - 609.1416625976562
+    quote: VSS_3
+- num: 100
+  name: VDD_3
+  type: power_in
+  desc: VDD_3
+  func: []
+  nc: false
+  cite:
+    page: 36
+    bbox:
+    - 72.29989624023438
+    - 619.59716796875
+    - 501.25762939453125
+    - 630.1416625976562
+    quote: VDD_3
+operating:
+  vdd_min: 2.0
+  vdd_max: 3.6
+  vdd_nominal: 3.3
+  temp_min: -40.0
+  temp_max: 85.0
+  units: V
+abs_max: {}
+features:
+- Cortex-M3 @72MHz
+- 512KB Flash / 64KB SRAM
+- FSMC + USB + CAN
+- VDD 2.0-3.6V
+reviewed: true
+extracted_by: rules+tables(deterministic)
+confidence: 0.95
+notes: 引脚表由确定性表格抽取流水线从 PDF p35 抽取（100 pin）。

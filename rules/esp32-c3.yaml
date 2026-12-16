@@ -1,0 +1,236 @@
+mpn: ESP32-C3
+package: QFN-32-EP(5x5)
+rules:
+- id: DECOUPLE-VDD3P3
+  kind: decoupling
+  severity: must
+  pins:
+  - '2'
+  - '3'
+  text: VDD3P3（引脚 2, 3）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD3P3
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 409.61895751953125
+    - 198.65524291992188
+    - 418.5853576660156
+    quote: VDD3P3
+- id: DECOUPLE-VDD3P3_RTC
+  kind: decoupling
+  severity: must
+  pins:
+  - '11'
+  text: VDD3P3_RTC（引脚 11）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD3P3_RTC
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 541.4249877929688
+    - 198.65524291992188
+    - 550.391357421875
+    quote: VDD3P3_RTC
+- id: DECOUPLE-VDD3P3_CPU
+  kind: decoupling
+  severity: must
+  pins:
+  - '17'
+  text: VDD3P3_CPU（引脚 17）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD3P3_CPU
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 629.2959594726562
+    - 198.65524291992188
+    - 638.2623291015625
+    quote: VDD3P3_CPU
+- id: DECOUPLE-VDD_SPI
+  kind: decoupling
+  severity: must
+  pins:
+  - '18'
+  text: VDD_SPI（引脚 18）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD_SPI
+  cite:
+    page: 15
+    bbox:
+    - 141.7220001220703
+    - 642.489990234375
+    - 145.04554748535156
+    - 657.0803833007812
+    quote: VDD3P3_CPU IO MUX
+- id: DECOUPLE-VDDA
+  kind: decoupling
+  severity: must
+  pins:
+  - '31'
+  - '32'
+  text: VDDA（引脚 31, 32）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDDA
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 176.3539581298828
+    - 198.65524291992188
+    - 185.3203582763672
+    quote: VDDA
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '33'
+  text: 地引脚（33:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 16
+    bbox: &id001
+    - 80.16500091552734
+    - 205.64395141601562
+    - 198.65524291992188
+    - 214.6103515625
+    quote: GND
+- id: THERMAL-EP
+  kind: thermal
+  severity: must
+  pins:
+  - '33'
+  text: 底部散热焊盘（GND, 引脚 33）必须焊接到 GND 铜皮：布置 3×3~4×4 过孔阵列（Ø0.3mm 孔 / 0.6mm 间距，盖油或塞孔）直达地平面；钢网开窗分格内缩（Chip2Lib 已按 -0.10mm 内缩并圆角）。
+  tags:
+  - thermal
+  - layout
+  - ep
+  cite:
+    page: 16
+    bbox: *id001
+    quote: GND
+- id: CRYSTAL-XTAL_32K
+  kind: crystal
+  severity: must
+  pins:
+  - '4'
+  - '5'
+  text: 低速晶振引脚 XTAL_32K_P/XTAL_32K_N（引脚 4, 5）：外接 32.768kHz 晶振时，负载电容按 C=2×(CL−C_stray) 计算（典型 2×12pF~2×22pF），走线短且包地；不用可配置为普通
+    IO。
+  tags:
+  - crystal
+  - crystal:32k
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 438.90997314453125
+    - 507.8417663574219
+    - 447.965576171875
+    quote: VDD3P3_RTC IO MUX Analog
+- id: CRYSTAL-XTAL
+  kind: crystal
+  severity: must
+  pins:
+  - '29'
+  - '30'
+  text: 主晶振引脚 XTAL_N/XTAL_P（引脚 29, 30）：按数据手册推荐频率选型晶振并配负载电容 （C=2×(CL−C_stray)）；晶振紧贴芯片放置，走线短且两侧包地，下方禁止走其他信号，串联电阻仅按手册要求预留。
+  tags:
+  - crystal
+  - crystal:xtal
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 147.06394958496094
+    - 199.65078735351562
+    - 156.0303497314453
+    quote: XTAL_N
+- id: ENABLE-CHIP_EN
+  kind: reset
+  severity: must
+  pins:
+  - '7'
+  text: CHIP_EN（引脚 7）使能脚：10kΩ 上拉至 VDD 并对地加 1µF（上电复位延时）；预留复位按键与下载模式控制。
+  tags:
+  - reset
+  - enable
+  - pullup
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 482.844970703125
+    - 199.65078735351562
+    - 491.8113708496094
+    quote: CHIP_EN
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：3.0V ~ 3.6V（标称 3.3V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: STRAP-ESP32C3
+  kind: strap
+  severity: must
+  pins:
+  - GPIO2
+  - GPIO8
+  - GPIO9
+  text: Strapping 引脚 GPIO2 / GPIO8 / GPIO9 在上电复位期间的电平决定启动模式（GPIO9=1 进入下载模式）与 ROM 打印；禁止接强上拉/下拉负载或大电容，必要时按目标模式加 10kΩ 上下拉并在原理图标注。
+  tags:
+  - strap
+  - boot
+  cite:
+    page: 24
+    bbox: null
+    quote: 2.6 Strapping Pins
+- id: XTAL-ESP32C3
+  kind: crystal
+  severity: must
+  pins:
+  - XTAL_P
+  - XTAL_N
+  text: XTAL_P(30) / XTAL_N(29)：外接 40MHz 晶振（±10ppm）+ 负载电容；晶振紧贴芯片，走线短、包地、下方净空；XTAL_32K_P/N(4/5) 可选接 32.768kHz 晶振用于 RTC。
+  tags:
+  - crystal
+  cite:
+    page: 12
+    bbox: null
+    quote: XTAL_P | XTAL_N
+- id: DIFF-USB-ESP32C3
+  kind: differential
+  severity: must
+  pins:
+  - GPIO18
+  - GPIO19
+  text: GPIO18(25)=USB_D−、GPIO19(26)=USB_D+（USB Serial/JTAG 控制器）：按 USB 差分对 90Ω 等长布线，GPIO19 内部带 USB_PU 上拉；可串 0Ω 或 22Ω 并靠近连接器放
+    ESD（USBLC6-2SC6）。
+  tags:
+  - diff
+  - diff:USB
+  cite:
+    page: 19
+    bbox: null
+    quote: USB_D- USB_D+ USB signal is a differential signal
+- id: POWER-USB-ESP32C3
+  kind: power
+  severity: should
+  pins:
+  - VDD_SPI
+  text: VDD_SPI 为内部 Flash 供电输出，需 0.1µF+1µF 去耦；VDD3P3/VDD3P3_RTC/VDD3P3_CPU/VDDA 每个电源域均需就近去耦（见各 DECOUPLE 规则）。
+  tags:
+  - decouple:VDD_SPI
+  cite: null

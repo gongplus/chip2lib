@@ -1,0 +1,85 @@
+mpn: AMS1117-3.3
+manufacturer: AMS Advanced Monolithic Systems
+lcsc: C6186
+category: LDO 线性稳压
+description: 1A low-dropout linear regulator, fixed 3.3V output, SOT-223
+datasheet:
+  file: datasheets/ams1117-3.3.pdf
+  sha256: 189a2651878a87d590b768eaa9b44217a3fdf460352ce6ecaff127221282a3f0
+  pages: 8
+  title: AMS1117 1A Low Dropout Voltage Regulator Datasheet (AMS)
+  url: https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186
+  lcsc: C6186
+  vendor: AMS
+package:
+  name: SOT-223
+  family: sot223
+  pin_count: 4
+  pitch: 2.3
+  body_w: 6.5
+  body_l: 3.5
+  lead_span: 7.0
+  lead_width: 0.74
+  lead_length: 0.9
+  body_h: 1.8
+  thermal_pad: false
+  density: B
+  source: 'datasheet p7 SOT-223: body 6.30-6.71 x 3.30-3.71, span 6.71-7.29, pitch 2.29 nom, pin width 0.64-0.84, height 1.80
+    max'
+  cite:
+    page: 7
+    quote: 3 LEAD SOT-223 PLASTIC PACKAGE 0.090 (2.29) NOM 0.071 (1.80) MAX
+pins:
+- num: 1
+  name: GND
+  type: power_in
+  desc: Ground (fixed version) / Adjust (adjustable version) — 1- Ground/Adjust
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- num: 2
+  name: VOUT
+  type: power_out
+  desc: Regulated output, 3.3V (2- VOUT)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- num: 3
+  name: VIN
+  type: power_in
+  desc: Input supply (3- VIN)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- num: 4
+  name: VOUT
+  type: power_out
+  desc: TAB IS OUTPUT (internally connected to pin 2)
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: TAB IS OUTPUT
+operating:
+  vdd_max: 15.0
+  vdd_nominal: 5.0
+  temp_min: -40.0
+  temp_max: 125.0
+  units: V
+abs_max:
+  Input Voltage: 15 V
+  Operating Junction Temperature: -40 to 125 °C
+features:
+- 1A LDO, fixed 3.3V
+- Dropout 1.3V max
+- SOT-223 (tab = VOUT)
+reviewed: true
+extracted_by: manual-review(LLM-fallback capable)
+confidence: 0.99
+notes: 图注型/合并单元格表格引脚表：人工复核自数据手册（每条引脚带页码与原文引用）。

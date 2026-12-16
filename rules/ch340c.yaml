@@ -1,0 +1,163 @@
+mpn: CH340C
+package: SOP-16
+rules:
+- id: DECOUPLE-V3
+  kind: decoupling
+  severity: must
+  pins:
+  - '4'
+  text: V3（引脚 4）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:V3
+  cite:
+    page: 3
+    bbox: null
+    quote: V3 | Power | When the power supply voltage is 5V, connect an external decoupling capacitor with a capacity of 0.1uF
+- id: DECOUPLE-VCC
+  kind: decoupling
+  severity: must
+  pins:
+  - '16'
+  text: VCC（引脚 16）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VCC
+  cite:
+    page: 3
+    bbox: null
+    quote: VCC | Power | Positive power input terminal, requires an external 0.1uF power decoupling capacitor
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '1'
+  text: 地引脚（1:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 3
+    bbox: null
+    quote: GND | Power | Common ground, directly connected to the ground of the USB bus
+- id: NC-FLOAT
+  kind: forbidden
+  severity: must
+  pins:
+  - '7'
+  text: 以下引脚禁止任何电气连接（符号已标 NO_CONNECT，PCB 不引出、不铺铜）：7:NC；数据手册明确要求 must be suspended。
+  tags:
+  - nc
+  - forbidden
+  cite:
+    page: 3
+    bbox: null
+    quote: 'CH340C: Empty pin, must be suspended'
+- id: DIFF-USB
+  kind: differential
+  severity: must
+  pins: &id001
+  - '5'
+  - '6'
+  text: USB 差分对 UD+(5)↔UD-(6)：按 90Ω 差分阻抗紧耦合等长走线（长度差 <0.15mm），参考地平面完整；ESD 保护器件靠近连接器放置（如 USBLC6-2SC6）；需要串阻时用 0~22Ω，手册注明直连时不得串联。
+  tags:
+  - diff
+  - diff:USB
+  - layout
+  cite:
+    page: 3
+    bbox: null
+    quote: UD+ | USB signal | Connect directly to the D+ data line of the USB bus without a series resistor
+- id: USB-DIRECT
+  kind: layout
+  severity: must
+  pins: *id001
+  text: UD+/UD- 必须直接连到 USB 连接器数据线，数据手册明确「without a series resistor」——禁止串接电阻。
+  tags:
+  - usb:direct
+  - diff:USB
+  cite:
+    page: 3
+    bbox: null
+    quote: UD+ | USB signal | Connect directly to the D+ data line of the USB bus without a series resistor
+- id: CAP-V3
+  kind: capacitor
+  severity: must
+  pins:
+  - '4'
+  text: 'V3（引脚 4）：3.3V regulator pin: with 5V VCC connect a 0.1uF decoupling capacitor; with 3.3V supply connect V3 to VCC'
+  tags:
+  - cap
+  - cap:V3
+  cite:
+    page: 3
+    bbox: null
+    quote: V3 | Power | When the power supply voltage is 5V, connect an external decoupling capacitor with a capacity of 0.1uF
+- id: CAP-VCC
+  kind: capacitor
+  severity: must
+  pins:
+  - '16'
+  text: VCC（引脚 16）：Positive power input, requires an external 0.1uF power decoupling capacitor
+  tags:
+  - cap
+  - cap:VCC
+  cite:
+    page: 3
+    bbox: null
+    quote: VCC | Power | Positive power input terminal, requires an external 0.1uF power decoupling capacitor
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：3.3V ~ 5.0V（标称 5.0V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：VCC: -0.5 to 6.0 V；VIO: -0.5 to VCC+0.5 V；TA: -20 to 70 °C'
+  tags:
+  - power:absmax
+  cite: null
+- id: CAP-V3-CH340C
+  kind: capacitor
+  severity: must
+  pins:
+  - V3
+  text: V3(4)：5V 供电（VCC=5V）时经 0.1µF 电容到 GND；3.3V 供电时 VCC 与 V3 短接并接 3.3V 电源（外部 3.3V 供电）。
+  tags:
+  - cap
+  - cap:V3
+  cite:
+    page: 3
+    bbox: null
+    quote: When the power supply voltage is 5V, connect an external decoupling capacitor with a capacity of 0.1uF
+- id: POWER-VCC-CH340C
+  kind: power
+  severity: must
+  pins:
+  - VCC
+  text: VCC(16)：就近 0.1µF 去耦；5V 供电时 VCC=5V、V3 接 0.1µF 电容；3.3V 供电时 VCC 与 V3 同接 3.3V。
+  tags:
+  - decouple:VCC
+  cite:
+    page: 3
+    bbox: null
+    quote: VCC | Power | Positive power input terminal, requires an external 0.1uF power decoupling capacitor
+- id: USB-CH340C
+  kind: differential
+  severity: must
+  pins:
+  - UD+
+  - UD-
+  text: UD+(5)/UD−(6) 直连 USB 连接器 D+/D−（数据手册明确 without a series resistor），差分 90Ω 等长走线，ESD 器件靠近连接器；可串 0Ω 调试焊盘。
+  tags:
+  - diff:USB
+  - usb:direct
+  cite:
+    page: 3
+    bbox: null
+    quote: Connect directly to the D+ data line of the USB bus without a series resistor

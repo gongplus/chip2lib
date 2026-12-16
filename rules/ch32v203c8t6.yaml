@@ -1,0 +1,235 @@
+mpn: CH32V203C8T6
+package: LQFP-48
+rules:
+- id: DECOUPLE-VBAT
+  kind: decoupling
+  severity: must
+  pins:
+  - '1'
+  text: VBAT（引脚 1）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VBAT
+  cite:
+    page: 23
+    bbox:
+    - 60.84000015258789
+    - 263.7953796386719
+    - 361.1575012207031
+    - 275.7120056152344
+    quote: VBAT
+- id: DECOUPLE-VDDA
+  kind: decoupling
+  severity: must
+  pins:
+  - '9'
+  text: VDDA（引脚 9）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDDA
+  cite:
+    page: 23
+    bbox:
+    - 60.84000015258789
+    - 456.995361328125
+    - 362.2019348144531
+    - 485.0495910644531
+    quote: VDDA WKUP
+- id: DECOUPLE-VDD_IO
+  kind: decoupling
+  severity: must
+  pins:
+  - '24'
+  - '48'
+  text: VDD_IO_1（引脚 24, 48）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD_IO
+  cite:
+    page: 24
+    bbox:
+    - 60.84000015258789
+    - 617.555419921875
+    - 368.5833435058594
+    - 645.7919921875
+    quote: VDD_IO_1 -VDD_
+- id: DECOUPLE-VDD
+  kind: decoupling
+  severity: must
+  pins:
+  - '36'
+  text: VDD_2（引脚 36）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD
+  cite:
+    page: 25
+    bbox:
+    - 60.84000015258789
+    - 503.7953796386719
+    - 363.1879577636719
+    - 515.7119750976562
+    quote: VDD_2
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '8'
+  - '23'
+  - '35'
+  - '47'
+  text: 地引脚（8:VSSA, 23:VSS_1, 35:VSS_2, 47:VSS_3）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 23
+    bbox:
+    - 60.84000015258789
+    - 440.6753845214844
+    - 361.0779724121094
+    - 452.59197998046875
+    quote: VSSA
+- id: CRYSTAL-OSC
+  kind: crystal
+  severity: must
+  pins:
+  - '5'
+  - '6'
+  text: 主晶振引脚 OSC_IN/OSC_OUT（引脚 5, 6）：按数据手册推荐频率选型晶振并配负载电容 （C=2×(CL−C_stray)）；晶振紧贴芯片放置，走线短且两侧包地，下方禁止走其他信号，串联电阻仅按手册要求预留。
+  tags:
+  - crystal
+  - crystal:osc
+  cite:
+    page: 23
+    bbox:
+    - 60.84000015258789
+    - 391.3229675292969
+    - 527.4019775390625
+    - 403.32958984375
+    quote: OSC_IN PD0(4)
+- id: RESET-NRST
+  kind: pull
+  severity: must
+  pins:
+  - '7'
+  text: NRST（引脚 7）：10kΩ 上拉至对应电源 + 100nF 对地（RC 复位延时）；走线远离干扰源，可预留 RC/按键。
+  tags:
+  - reset
+  - pullup
+  cite:
+    page: 23
+    bbox:
+    - 60.84000015258789
+    - 424.3553771972656
+    - 364.3309020996094
+    - 436.089599609375
+    quote: NRST
+- id: BOOT-BOOT0
+  kind: strap
+  severity: must
+  pins:
+  - '44'
+  text: BOOT0（引脚 44）启动配置脚：10kΩ 下拉至 GND（默认从主 Flash 启动）；预留跳线/按键拉高供 ISP 下载，复位期间电平必须稳定。
+  tags:
+  - boot
+  - strap
+  cite:
+    page: 26
+    bbox:
+    - 60.84000015258789
+    - 272.7953796386719
+    - 367.8087158203125
+    - 284.52960205078125
+    quote: BOOT0
+- id: DIFF-USB
+  kind: differential
+  severity: must
+  pins:
+  - '43'
+  - '42'
+  text: USB 差分对 PB7(43)↔PB6(42)：按 90Ω 差分阻抗紧耦合等长走线（长度差 <0.15mm），参考地平面完整；ESD 保护器件靠近连接器放置（如 USBLC6-2SC6）；需要串阻时用 0~22Ω，手册注明直连时不得串联。
+  tags:
+  - diff
+  - diff:USB
+  - layout
+  cite:
+    page: 26
+    bbox:
+    - 408.5999755859375
+    - 221.55540466308594
+    - 455.98089599609375
+    - 264.48956298828125
+    quote: I2C1_SDA FT PB7 TIM4_CH2 USART1_RX_1 USBFS_DP
+- id: DEBUG-SWD
+  kind: layout
+  severity: should
+  pins:
+  - '34'
+  - '37'
+  text: 调试口（PA13, PA14）引出到测试点/排针，走线短；SWDIO 预留 10kΩ 上拉，SWCLK 预留 10kΩ 下拉（或按调试器要求）。
+  tags:
+  - debug
+  cite:
+    page: 25
+    bbox:
+    - 407.5199890136719
+    - 454.35540771484375
+    - 457.1862487792969
+    - 482.88958740234375
+    quote: TIM1_ETR FT SWDIO PA13
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：2.4V ~ 3.6V（标称 3.3V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: BOOT-CH32
+  kind: strap
+  severity: must
+  pins:
+  - BOOT0
+  - PB2
+  text: BOOT0(44) 10kΩ 下拉至 GND 从主 Flash 启动；PB2/BOOT1(20) 与 BOOT0 组合选择启动模式（见 datasheet 启动配置）；预留 BOOT0 拉高跳线供 USB/UART 下载。
+  tags:
+  - boot
+  - strap
+  cite:
+    page: 20
+    bbox: null
+    quote: PB2 FT USART4_CK BOOT1(5)
+- id: VBAT-CH32
+  kind: power
+  severity: must
+  pins:
+  - VBAT
+  text: VBAT(1)：无后备电池时接 VDD 并就近 100nF 去耦，不可悬空。
+  tags:
+  - power
+  - vbat
+  cite: null
+- id: XTAL-CH32
+  kind: crystal
+  severity: must
+  pins:
+  - OSC_IN
+  - OSC_OUT
+  text: OSC_IN(5)/OSC_OUT(6)：外接 8MHz 主晶振 + 2 个负载电容（CH32V203 内部有 PLL，最高 144MHz）；晶振紧贴芯片、包地；PC14/PC15 可接 32.768kHz RTC 晶振。
+  tags:
+  - crystal
+  cite:
+    page: 5
+    bbox: null
+    quote: OSC_IN PD0(4)
+- id: DEBUG-CH32
+  kind: layout
+  severity: should
+  pins:
+  - PA13
+  - PA14
+  text: PA13(SWDIO)/PA14(SWCLK) 引出 SWD 调试口（WCH-LinkE 下载/调试）；走线短，预留上拉。
+  tags:
+  - debug
+  cite: null

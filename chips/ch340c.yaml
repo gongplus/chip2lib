@@ -1,0 +1,194 @@
+mpn: CH340C
+manufacturer: WCH 南京沁恒
+lcsc: C84681
+category: USB-UART 桥
+description: USB to UART bridge with built-in clock (no external crystal), SOP-16
+datasheet:
+  file: datasheets/ch340c.pdf
+  sha256: 5cb6dc879dd59ee50464e45f9cda081fa675fbe34e443220d7d5acd2d7618967
+  pages: 16
+  title: CH340 Datasheet V3C (WCH)
+  url: https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf?productCode=C84681
+  lcsc: C84681
+  vendor: WCH
+package:
+  name: SOP-16
+  family: sop
+  pin_count: 16
+  pitch: 1.27
+  body_w: 9.9
+  body_l: 3.9
+  lead_span: 6.0
+  lead_width: 0.4
+  lead_length: 0.6
+  body_h: 1.55
+  thermal_pad: false
+  density: B
+  source: 'datasheet p2 §3 Package: SOP-16, shaping width 3.9mm (150mil), pin spacing 1.27mm; body 9.9mm, span 6.0mm standard'
+  cite:
+    page: 2
+    quote: SOP-16 | 3.9mm | 150mil | 1.27mm | 50mil
+pins:
+- num: 1
+  name: GND
+  type: power_in
+  desc: Common ground, directly connected to the ground of the USB bus
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: GND | Power | Common ground, directly connected to the ground of the USB bus
+- num: 2
+  name: TXD
+  type: output
+  desc: Serial data output (CH340R model is inverted output)
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: TXD | Output | Serial data output
+- num: 3
+  name: RXD
+  type: input
+  desc: Serial data input with built-in controllable pull-up and pull-down resistors
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: RXD | Input | Serial data input with built-in controllable pull-up and pull-down resistors
+- num: 4
+  name: V3
+  type: power_in
+  desc: '3.3V regulator pin: with 5V VCC connect a 0.1uF decoupling capacitor; with 3.3V supply connect V3 to VCC'
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: V3 | Power | When the power supply voltage is 5V, connect an external decoupling capacitor with a capacity of 0.1uF
+- num: 5
+  name: UD+
+  type: bidirectional
+  desc: USB D+ data line; connect directly without a series resistor
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: UD+ | USB signal | Connect directly to the D+ data line of the USB bus without a series resistor
+- num: 6
+  name: UD-
+  type: bidirectional
+  desc: USB D- data line; connect directly without a series resistor
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: UD- | USB signal | Connect directly to the D- data line of the USB bus without a series resistor
+- num: 7
+  name: NC
+  type: no_connect
+  desc: 'CH340C: Empty pin, must be suspended'
+  func: []
+  nc: true
+  cite:
+    page: 3
+    quote: 'CH340C: Empty pin, must be suspended'
+- num: 8
+  name: OUT#
+  type: output
+  desc: 'CH340C: MODEM general output signal, active low; some lots can be switched to second DTR#'
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: 'OUT# | Output | CH340C: MODEM general output signal, software defined, active low'
+- num: 9
+  name: CTS#
+  type: input
+  desc: MODEM contact input signal, clear to send, active low
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: CTS# | Input | MODEM contact input signal, clear to send, active low
+- num: 10
+  name: DSR#
+  type: input
+  desc: MODEM contact input signal, data device ready, active low
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: DSR# | Input | MODEM contact input signal, data device ready, active low
+- num: 11
+  name: RI#
+  type: input
+  desc: MODEM contact input signal, ringing indication, active low
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: RI# | Input | MODEM contact input signal, ringing indication, active low
+- num: 12
+  name: DCD#
+  type: input
+  desc: MODEM contact input signal, carrier detection, active low
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: DCD# | Input | MODEM contact input signal, carrier detection
+- num: 13
+  name: DTR#
+  type: output
+  desc: MODEM contact output signal, data terminal ready, active low
+  func: []
+  nc: false
+  cite:
+    page: 4
+    quote: DTR# | Output | MODEM contact output signal, data terminal ready, active low
+- num: 14
+  name: RTS#
+  type: output
+  desc: MODEM contact output signal, request to send, active low
+  func: []
+  nc: false
+  cite:
+    page: 4
+    quote: RTS# | Output | MODEM contact output signal, request to send, active low
+- num: 15
+  name: R232
+  type: input
+  desc: 'CH340T/R/G/C: Auxiliary RS232 enable, active high, built-in pull-down'
+  func: []
+  nc: false
+  cite:
+    page: 4
+    quote: 'R232 | Input | CH340T/R/G/C: Auxiliary RS232 enable, active high level, built-in pull-down'
+- num: 16
+  name: VCC
+  type: power_in
+  desc: Positive power input, requires an external 0.1uF power decoupling capacitor
+  func: []
+  nc: false
+  cite:
+    page: 3
+    quote: VCC | Power | Positive power input terminal, requires an external 0.1uF power decoupling capacitor
+operating:
+  vdd_min: 3.3
+  vdd_max: 5.0
+  vdd_nominal: 5.0
+  temp_min: -20.0
+  temp_max: 70.0
+  units: V
+abs_max:
+  VCC: -0.5 to 6.0 V
+  VIO: -0.5 to VCC+0.5 V
+  TA: -20 to 70 °C
+features:
+- USB to UART, built-in clock
+- VCC 5V (V3 0.1uF) or 3.3V (V3=VCC)
+- No crystal needed
+reviewed: true
+extracted_by: manual-review(LLM-fallback capable)
+confidence: 0.99
+notes: 图注型/合并单元格表格引脚表：人工复核自数据手册（每条引脚带页码与原文引用）。

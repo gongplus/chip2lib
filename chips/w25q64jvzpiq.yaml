@@ -1,0 +1,170 @@
+mpn: W25Q64JVZPIQ
+manufacturer: Winbond 华邦
+lcsc: C2940197
+category: SPI NOR Flash
+description: 64Mbit (8MB) Serial NOR Flash, Quad SPI, WSON-8 6x5 with exposed pad
+datasheet:
+  file: datasheets/w25q64jvzpiq.pdf
+  sha256: 2b1a0b90d88b9731145add0972c16346de0ee381892368744816c8220192b1f6
+  pages: 100
+  title: W25Q64JV Datasheet (Winbond)
+  url: https://datasheet.lcsc.com/datasheet/pdf/728db9290550d5659600447681ce4750.pdf?productCode=C2940197
+  lcsc: C2940197
+  vendor: Winbond
+package:
+  name: WSON-8-EP(6x5)
+  family: dfn
+  pin_count: 8
+  pitch: 1.27
+  body_w: 6.0
+  body_l: 5.0
+  lead_width: 0.4
+  lead_length: 0.6
+  body_h: 0.75
+  ep_w: 3.4
+  ep_l: 4.3
+  thermal_pad: true
+  density: B
+  source: 'datasheet p68 §10.2 WSON 8-Pad 6x5mm: D=6.00, E=5.00, D2=3.40, E2=4.30, e=1.27, L=0.60, b=0.40, A=0.75'
+  cite:
+    page: 68
+    quote: 10.2 Package Dimensions WSON 8-Pad 6x5mm
+pins:
+- num: 1
+  name: /CS
+  type: input
+  desc: Chip Select Input
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 500.125
+    - 350.9720458984375
+    - 510.1600036621094
+    quote: Chip Select Input
+- num: 2
+  name: DO (IO1)
+  type: bidirectional
+  desc: Data Output (Data Input Output 1)(1)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 515.5599975585938
+    - 425.4219665527344
+    - 525.8800048828125
+    quote: Data Output (Data Input Output 1)(1)
+- num: 3
+  name: /WP (IO2)
+  type: bidirectional
+  desc: Write Protect Input ( Data Input Output 2)(2)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 531.1599731445312
+    - 453.8919677734375
+    - 541.47998046875
+    quote: Write Protect Input ( Data Input Output 2)(2)
+- num: 4
+  name: GND
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 547.1949462890625
+    - 312.4610290527344
+    - 557.22998046875
+    quote: GND
+- num: 5
+  name: DI (IO0)
+  type: bidirectional
+  desc: Data Input (Data Input Output 0)(1)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 562.510009765625
+    - 418.45599365234375
+    - 572.8300170898438
+    quote: Data Input (Data Input Output 0)(1)
+- num: 6
+  name: CLK
+  type: input
+  desc: Serial Clock Input
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 578.3949584960938
+    - 352.9970703125
+    - 588.4299926757812
+    quote: Serial Clock Input
+- num: 7
+  name: /HOLD or/RESET (IO3)
+  type: bidirectional
+  desc: Hold or Reset Input (Data Input Output 3)(2)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 148.33999633789062
+    - 594.114990234375
+    - 221.39297485351562
+    - 614.4700317382812
+    quote: Hold or Reset Input (Data Input Output 3)(2)
+- num: 8
+  name: VCC
+  type: power_in
+  desc: Supply
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 620.0349731445312
+    - 337.9850158691406
+    - 630.0700073242188
+    quote: Supply
+- num: 9
+  name: EP
+  type: power_in
+  desc: Exposed thermal pad (connect to GND plane per datasheet)
+  func: []
+  nc: false
+  cite:
+    page: 68
+    quote: Exposed pad is not connected to any internal electrical signals, may be left floating or connected to GND
+operating:
+  vdd_min: 2.7
+  vdd_max: 3.6
+  vdd_nominal: 3.3
+  temp_min: -40.0
+  temp_max: 85.0
+  units: V
+abs_max:
+  VCC: -0.6 to 4.6 V
+features:
+- 64Mbit SPI NOR Flash, WSON 6x5
+- 'EP not internally connected: float or connect GND'
+- 2.7-3.6V supply
+reviewed: true
+extracted_by: rules+tables(deterministic)
+confidence: 0.95
+notes: 引脚表由确定性表格抽取流水线从 PDF p6 抽取（8 pin）。

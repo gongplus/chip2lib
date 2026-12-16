@@ -1,0 +1,111 @@
+mpn: ME6211C33M5G-N
+package: SOT-23-5
+rules:
+- id: DECOUPLE-VIN
+  kind: decoupling
+  severity: must
+  pins:
+  - '1'
+  text: VIN（引脚 1）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VIN
+  cite:
+    page: 4
+    bbox:
+    - 101.66000366210938
+    - 597.2631225585938
+    - 505.3192443847656
+    - 609.8416137695312
+    quote: Input
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '2'
+  text: 地引脚（2:VSS）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 4
+    bbox:
+    - 101.66000366210938
+    - 613.5831909179688
+    - 494.713134765625
+    - 626.1615600585938
+    quote: VSS
+- id: NC-FLOAT
+  kind: forbidden
+  severity: must
+  pins:
+  - '4'
+  text: 以下引脚禁止任何电气连接（符号已标 NO_CONNECT，PCB 不引出、不铺铜）：4:NC。
+  tags:
+  - nc
+  - forbidden
+  cite:
+    page: 4
+    bbox:
+    - 101.66000366210938
+    - 646.1031494140625
+    - 504.94677734375
+    - 657.8775634765625
+    quote: No connect (leave floating)
+- id: ENABLE-CE
+  kind: reset
+  severity: must
+  pins:
+  - '3'
+  text: CE（引脚 3）使能脚：10kΩ 上拉至 VDD 并对地加 1µF（上电复位延时）；预留复位按键与下载模式控制。
+  tags:
+  - reset
+  - enable
+  - pullup
+  cite:
+    page: 4
+    bbox:
+    - 101.66000366210938
+    - 629.7831420898438
+    - 518.2779541015625
+    - 641.5575561523438
+    quote: /OFF Control
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：2.0V ~ 6.0V（标称 3.3V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：VIN: 6.5 V；IOUT: 600 mA；VCE: VSS-0.3 to VIN+0.3 V'
+  tags:
+  - power:absmax
+  cite: null
+- id: LDO-CAPS-ME6211
+  kind: capacitor
+  severity: must
+  pins:
+  - VIN
+  - VOUT
+  text: 输入电容 CIN=1µF、输出电容 CL=1µF（数据手册测试条件；实际建议 ≥1µF X7R，必要时 4.7µF），电容尽量紧贴 VIN/VOUT 引脚；输出走线加宽。
+  tags:
+  - cap
+  - ldo-caps
+  cite:
+    page: 6
+    bbox: null
+    quote: CIN=CL=1uF
+- id: ENABLE-CE-ME6211
+  kind: reset
+  severity: should
+  pins:
+  - CE
+  text: CE(3) 高有效使能：常开时直接接 VIN（并 10kΩ 上拉）；MCU 控制时保证高电平 ≥ VIH 且上电默认高。
+  tags:
+  - enable
+  cite: null

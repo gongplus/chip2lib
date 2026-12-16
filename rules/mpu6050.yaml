@@ -1,0 +1,214 @@
+mpn: MPU-6050
+package: QFN-24-EP(4x4)
+rules:
+- id: DECOUPLE-VLOGIC
+  kind: decoupling
+  severity: must
+  pins:
+  - '8'
+  text: VLOGIC（引脚 8）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VLOGIC
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 204.54380798339844
+    - 402.1382751464844
+    - 213.50840759277344
+    quote: I/O supply voltage
+- id: DECOUPLE-VDD
+  kind: decoupling
+  severity: must
+  pins:
+  - '13'
+  text: VDD（引脚 13）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VDD
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 278.8537902832031
+    - 495.91668701171875
+    - 287.8183898925781
+    quote: supply voltage and Digital I/O supply voltage
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '18'
+  text: 地引脚（18:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 291.3337707519531
+    - 388.7034912109375
+    - 300.2983703613281
+    quote: supply ground
+- id: THERMAL-EP
+  kind: thermal
+  severity: must
+  pins:
+  - '25'
+  text: 底部散热焊盘（EP, 引脚 25）必须焊接到 GND 铜皮：布置 3×3~4×4 过孔阵列（Ø0.3mm 孔 / 0.6mm 间距，盖油或塞孔）直达地平面；钢网开窗分格内缩（Chip2Lib 已按 -0.10mm 内缩并圆角）。
+  tags:
+  - thermal
+  - layout
+  - ep
+  cite:
+    page: 1
+    bbox: null
+    quote: Exposed pad / thermal pad
+- id: NC-FLOAT
+  kind: forbidden
+  severity: must
+  pins:
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '14'
+  - '15'
+  - '16'
+  - '17'
+  - '19'
+  - '21'
+  - '22'
+  text: 以下引脚禁止任何电气连接（符号已标 NO_CONNECT，PCB 不引出、不铺铜）：2:NC；3:NC；4:NC；5:NC；14:NC；15:NC；16:NC；17:NC；19:RESV；21:RESV；22:RESV。
+  tags:
+  - nc
+  - forbidden
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- id: PULLUP-I2C
+  kind: pull
+  severity: must
+  pins:
+  - '24'
+  - '23'
+  text: I²C 开漏总线 SDA(24) / SCL(23)：各接 4.7kΩ 上拉至 VIO（总线电容大时降至 2.2kΩ）；SDA/SCL 并行走线、远离高频时钟，上拉电阻靠近器件。
+  tags:
+  - pullup
+  - pullup:i2c
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 376.84881591796875
+    - 387.69012451171875
+    - 387.0583801269531
+    quote: serial data (SDA)
+- id: TIE-GND-CLKIN
+  kind: tie
+  severity: should
+  pins:
+  - '1'
+  text: CLKIN（引脚 1）未使用时应接 GND：external reference clock input. Connect to GND if unused.
+  tags:
+  - tie
+  - tie:clkin
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 154.8638153076172
+    - 552.3372192382812
+    - 163.8284149169922
+    quote: external reference clock input. Connect to GND if unused.
+- id: TIE-GND-FSYNC
+  kind: tie
+  severity: should
+  pins:
+  - '11'
+  text: FSYNC（引脚 11）未使用时应接 GND：synchronization digital input. Connect to GND if unused.
+  tags:
+  - tie
+  - tie:fsync
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 254.13377380371094
+    - 537.3284301757812
+    - 263.0983581542969
+    quote: synchronization digital input. Connect to GND if unused.
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：2.375V ~ 3.46V（标称 3.3V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: I2C-ADDR-MPU
+  kind: strap
+  severity: must
+  pins:
+  - AD0
+  text: AD0(9) 决定 I²C 地址：AD0=0 → 0x68，AD0=1 → 0x69；必须接 GND 或 VLOGIC，不可悬空；接 MCU 时可用 GPIO 动态切换。
+  tags:
+  - strap
+  - i2c:addr
+  cite:
+    page: 15
+    bbox: null
+    quote: AD0 = 0 1101000 AD0 = 1 1101001
+- id: CAP-REGOUT-MPU
+  kind: capacitor
+  severity: must
+  pins:
+  - REGOUT
+  text: REGOUT(10)：内部稳压滤波输出，需接 0.1µF 电容到 GND（靠近引脚）。
+  tags:
+  - cap
+  - cap:REGOUT
+  cite: null
+- id: CAP-CPOUT-MPU
+  kind: capacitor
+  severity: must
+  pins:
+  - CPOUT
+  text: CPOUT(20/22)：电荷泵输出，需接 2.2nF 电容到 GND（靠近引脚，低 ESL）。
+  tags:
+  - cap
+  - cap:CPOUT
+  cite: null
+- id: TIE-FSYNC-MPU
+  kind: tie
+  severity: should
+  pins:
+  - FSYNC
+  text: FSYNC(11) 未使用时应接 GND；CLKIN(1) 未使用时应接 GND（内部参考时钟）。
+  tags:
+  - tie
+  cite: null
+- id: LAYOUT-IMU
+  kind: layout
+  severity: should
+  pins: []
+  text: IMU 摆放：远离 LDO/DC-DC 与发热器件；X/Y 轴与 PCB 机械轴对齐（丝印标出坐标轴）；VDD/VLOGIC 去耦靠近引脚；EP 焊盘下不打裸露过孔。
+  tags:
+  - layout
+  cite: null
+- id: I2C-LEVEL-MPU
+  kind: power
+  severity: should
+  pins:
+  - VLOGIC
+  text: VLOGIC(8) 为数字 IO 电源（1.71V~VDD）：决定 I²C 电平，需单独 100nF 去耦；不可悬空。
+  tags:
+  - decouple:VLOGIC
+  cite: null

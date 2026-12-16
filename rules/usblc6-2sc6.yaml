@@ -1,0 +1,60 @@
+mpn: USBLC6-2SC6
+package: SOT-23-6
+rules:
+- id: DECOUPLE-VBUS
+  kind: decoupling
+  severity: must
+  pins:
+  - '5'
+  text: VBUS（引脚 5）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VBUS
+  cite:
+    page: 1
+    bbox: null
+    quote: 'Figure 1. Functional diagram (top view): 5 VBUS'
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '2'
+  text: 地引脚（2:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 1
+    bbox: null
+    quote: 'Figure 1. Functional diagram (top view): 2 GND'
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：?V ~ 5.25V（标称 5.0V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：VPP: IEC 61000-4-2 ±15 kV (air/contact)；Tj: -40 to 125 °C'
+  tags:
+  - power:absmax
+  cite: null
+- id: LAYOUT-USBLC6
+  kind: layout
+  severity: must
+  pins:
+  - I/O1
+  - I/O2
+  - VBUS
+  text: 直通式 ESD 布局：I/O1(1↔6)、I/O2(3↔4) 走线先经 USBLC6 再到后级器件（不绕支路）；VBUS(5) 就近 100nF 去耦；GND(2) 就近下地。
+  tags:
+  - layout
+  - esd
+  cite:
+    page: 1
+    bbox: null
+    quote: Figure 1. Functional diagram (top view)

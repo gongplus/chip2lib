@@ -1,0 +1,74 @@
+mpn: AMS1117-3.3
+package: SOT-223
+rules:
+- id: CAP-VOUT
+  kind: decoupling
+  severity: must
+  pins:
+  - '2'
+  - '4'
+  text: VOUT（引脚 2, 4）为电源输出：就近放置输出电容（≥1µF X7R，LDO 类按数据手册要求加大到 10µF 级）并预留 100nF 高频去耦；输出走线加宽，先过电容再进负载。
+  tags:
+  - decouple
+  - decouple:VOUT
+  - cap:VOUT
+  cite:
+    page: 1
+    bbox: null
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- id: DECOUPLE-VIN
+  kind: decoupling
+  severity: must
+  pins:
+  - '3'
+  text: VIN（引脚 3）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VIN
+  cite:
+    page: 1
+    bbox: null
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '1'
+  text: 地引脚（1:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 1
+    bbox: null
+    quote: 1- Ground/Adjust 2- VOUT 3- VIN
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：?V ~ 15.0V（标称 5.0V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：Input Voltage: 15 V；Operating Junction Temperature: -40 to 125 °C'
+  tags:
+  - power:absmax
+  cite: null
+- id: LDO-CAPS-AMS1117
+  kind: capacitor
+  severity: must
+  pins:
+  - VIN
+  - VOUT
+  text: AMS1117 为传统 NPN 架构 LDO：输入、输出各放置 ≥10µF 电容（输出电容对环路稳定关键），靠近引脚；大电流/高压差时利用 TAB 与铜皮散热（SOT-223 θJA≈90°C/W）。
+  tags:
+  - cap
+  - ldo-caps
+  cite:
+    page: 2
+    bbox: null
+    quote: SOT-223 package θJA=90°C/W

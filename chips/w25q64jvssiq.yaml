@@ -1,0 +1,161 @@
+mpn: W25Q64JVSSIQ
+manufacturer: Winbond 华邦
+lcsc: C179171
+category: SPI NOR Flash
+description: 64Mbit (8MB) Serial NOR Flash, Quad SPI, SOIC-8 208mil
+datasheet:
+  file: datasheets/w25q64jvssiq.pdf
+  sha256: 9f2073343ef0e6a913ba956ee44c6c56501c8285808d58bed0d3af4e3df8eec7
+  pages: 100
+  title: W25Q64JV Datasheet (Winbond)
+  url: https://datasheet.lcsc.com/datasheet/pdf/d77c353a9728c34cf393902d06a1ff29.pdf?productCode=C179171
+  lcsc: C179171
+  vendor: Winbond
+package:
+  name: SOP-8(208mil)
+  family: sop
+  pin_count: 8
+  pitch: 1.27
+  body_w: 5.28
+  body_l: 5.28
+  lead_span: 7.9
+  lead_width: 0.42
+  lead_length: 0.65
+  body_h: 1.95
+  thermal_pad: false
+  density: B
+  source: 'datasheet p67 §10.1 SOIC 208-mil package dimensions: D=5.28, E=5.28, e=1.27, H=7.90, L=0.65, b=0.42, A=1.95'
+  cite:
+    page: 67
+    quote: 10.1 Package Dimensions SOIC 208-mil
+pins:
+- num: 1
+  name: /CS
+  type: input
+  desc: Chip Select Input
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 500.125
+    - 350.9720458984375
+    - 510.1600036621094
+    quote: Chip Select Input
+- num: 2
+  name: DO (IO1)
+  type: bidirectional
+  desc: Data Output (Data Input Output 1)(1)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 515.5599975585938
+    - 425.4219665527344
+    - 525.8800048828125
+    quote: Data Output (Data Input Output 1)(1)
+- num: 3
+  name: /WP (IO2)
+  type: bidirectional
+  desc: Write Protect Input ( Data Input Output 2)(2)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 531.1599731445312
+    - 453.8619689941406
+    - 541.47998046875
+    quote: Write Protect Input ( Data Input Output 2)(2)
+- num: 4
+  name: GND
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 547.1649780273438
+    - 312.4610290527344
+    - 557.2000122070312
+    quote: GND
+- num: 5
+  name: DI (IO0)
+  type: bidirectional
+  desc: Data Input (Data Input Output 0)(1)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 562.47998046875
+    - 418.45599365234375
+    - 572.7999877929688
+    quote: Data Input (Data Input Output 0)(1)
+- num: 6
+  name: CLK
+  type: input
+  desc: Serial Clock Input
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 578.364990234375
+    - 352.9970703125
+    - 588.4000244140625
+    quote: Serial Clock Input
+- num: 7
+  name: /HOLD or/RESET (IO3)
+  type: bidirectional
+  desc: Hold or Reset Input (Data Input Output 3)(2)
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 148.33999633789062
+    - 594.114990234375
+    - 221.39297485351562
+    - 614.4700317382812
+    quote: Hold or Reset Input (Data Input Output 3)(2)
+- num: 8
+  name: VCC
+  type: power_in
+  desc: Supply
+  func: []
+  nc: false
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 620.0349731445312
+    - 337.9850158691406
+    - 630.0700073242188
+    quote: Supply
+operating:
+  vdd_min: 2.7
+  vdd_max: 3.6
+  vdd_nominal: 3.3
+  temp_min: -40.0
+  temp_max: 85.0
+  units: V
+abs_max:
+  VCC: -0.6 to 4.6 V
+  VIO: -0.6 to VCC+0.4 V
+features:
+- 64Mbit SPI NOR Flash
+- Quad SPI up to 133MHz
+- 2.7-3.6V supply
+reviewed: true
+extracted_by: rules+tables(deterministic)
+confidence: 0.95
+notes: 引脚表由确定性表格抽取流水线从 PDF p6 抽取（8 pin）。

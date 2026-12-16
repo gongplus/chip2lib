@@ -1,0 +1,540 @@
+mpn: ESP32-C3
+manufacturer: Espressif 乐鑫
+lcsc: C2838500
+category: Wi-Fi/BLE SoC
+description: RISC-V single-core Wi-Fi 4 + Bluetooth 5 LE SoC, QFN-32 (5x5), 3.7x3.7 exposed pad
+datasheet:
+  file: datasheets/esp32-c3.pdf
+  sha256: 0515a1b867e69abab2e43f5d2137a3e2cdb0b94471728b59a4cf661191a6f34b
+  pages: 60
+  title: ESP32-C3 Series Datasheet v1.5 (Espressif)
+  url: https://datasheet.lcsc.com/datasheet/pdf/a3fec06e5509ae9c39e1e993ca10d5ab.pdf?productCode=C2838500
+  lcsc: C2838500
+  vendor: Espressif
+package:
+  name: QFN-32-EP(5x5)
+  family: qfn
+  pin_count: 32
+  pitch: 0.5
+  body_w: 5.0
+  body_l: 5.0
+  lead_width: 0.25
+  lead_length: 0.4
+  body_h: 0.9
+  ep_w: 3.7
+  ep_l: 3.7
+  thermal_pad: true
+  density: B
+  source: datasheet p54 Fig 5-1 QFN32 (5x5mm) + Espressif recommended land (EP 3.7x3.7)
+  cite:
+    page: 54
+    quote: Figure 5-1. QFN32 (5x5 mm) Package
+pins:
+- num: 1
+  name: LNA_IN
+  type: unspecified
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 394.9739685058594
+    - 199.65078735351562
+    - 403.94036865234375
+    quote: LNA_IN
+- num: 2
+  name: VDD3P3
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 409.61895751953125
+    - 198.65524291992188
+    - 418.5853576660156
+    quote: VDD3P3
+- num: 3
+  name: VDD3P3
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 424.26495361328125
+    - 198.65524291992188
+    - 433.2313537597656
+    quote: VDD3P3
+- num: 4
+  name: XTAL_32K_P
+  type: bidirectional
+  desc: VDD3P3_RTC IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 438.90997314453125
+    - 507.8417663574219
+    - 447.965576171875
+    quote: VDD3P3_RTC IO MUX Analog
+- num: 5
+  name: XTAL_32K_N
+  type: bidirectional
+  desc: VDD3P3_RTC IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 453.5549621582031
+    - 507.8417663574219
+    - 462.6105651855469
+    quote: VDD3P3_RTC IO MUX Analog
+- num: 6
+  name: GPIO2
+  type: bidirectional
+  desc: VDD3P3_RTC IE IE IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 468.199951171875
+    - 507.8417663574219
+    - 477.25555419921875
+    quote: VDD3P3_RTC IE IE IO MUX Analog
+- num: 7
+  name: CHIP_EN
+  type: unspecified
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 482.844970703125
+    - 199.65078735351562
+    - 491.8113708496094
+    quote: CHIP_EN
+- num: 8
+  name: GPIO3
+  type: bidirectional
+  desc: VDD3P3_RTC IE IE IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 497.4899597167969
+    - 507.8417663574219
+    - 506.5455627441406
+    quote: VDD3P3_RTC IE IE IO MUX Analog
+- num: 9
+  name: MTMS
+  type: bidirectional
+  desc: VDD3P3_RTC IE IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 512.1349487304688
+    - 507.8417663574219
+    - 521.1905517578125
+    quote: VDD3P3_RTC IE IO MUX Analog
+- num: 10
+  name: MTDI
+  type: bidirectional
+  desc: VDD3P3_RTC IE IO MUX Analog
+  func:
+  - VDD3P3_RTC
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 526.7799682617188
+    - 507.8417663574219
+    - 535.8355712890625
+    quote: VDD3P3_RTC IE IO MUX Analog
+- num: 11
+  name: VDD3P3_RTC
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 541.4249877929688
+    - 198.65524291992188
+    - 550.391357421875
+    quote: VDD3P3_RTC
+- num: 12
+  name: MTCK
+  type: bidirectional
+  desc: 7 VDD3P3_CPU IE IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 383.4339904785156
+    - 554.6190185546875
+    - 386.7575378417969
+    - 565.1256103515625
+    quote: 7 VDD3P3_CPU IE IO MUX
+- num: 13
+  name: MTDO
+  type: bidirectional
+  desc: VDD3P3_CPU IE IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 570.7149658203125
+    - 466.7719421386719
+    - 579.7705688476562
+    quote: VDD3P3_CPU IE IO MUX
+- num: 14
+  name: GPIO8
+  type: bidirectional
+  desc: VDD3P3_CPU IE IE IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 585.3609619140625
+    - 466.7719421386719
+    - 594.4165649414062
+    quote: VDD3P3_CPU IE IE IO MUX
+- num: 15
+  name: GPIO9
+  type: bidirectional
+  desc: VDD3P3_CPU IE, WPU IE, WPU IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 600.0059814453125
+    - 466.7719421386719
+    - 609.0615844726562
+    quote: VDD3P3_CPU IE, WPU IE, WPU IO MUX
+- num: 16
+  name: GPIO10
+  type: bidirectional
+  desc: VDD3P3_CPU IE IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 614.6509399414062
+    - 466.7719421386719
+    - 623.70654296875
+    quote: VDD3P3_CPU IE IO MUX
+- num: 17
+  name: VDD3P3_CPU
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 629.2959594726562
+    - 198.65524291992188
+    - 638.2623291015625
+    quote: VDD3P3_CPU
+- num: 18
+  name: VDD_SPI
+  type: power_in
+  desc: VDD3P3_CPU IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 141.7220001220703
+    - 642.489990234375
+    - 145.04554748535156
+    - 657.0803833007812
+    quote: VDD3P3_CPU IO MUX
+- num: 19
+  name: SPIHD
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 658.5859375
+    - 466.7719421386719
+    - 667.6415405273438
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 20
+  name: SPIWP
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 673.23095703125
+    - 466.7719421386719
+    - 682.2865600585938
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 21
+  name: SPICS0
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 687.8759765625
+    - 466.7719421386719
+    - 696.9315795898438
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 22
+  name: SPICLK
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 702.5209350585938
+    - 466.7719421386719
+    - 711.5765380859375
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 23
+  name: SPID
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 717.1659545898438
+    - 466.7719421386719
+    - 726.2215576171875
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 24
+  name: SPIQ
+  type: bidirectional
+  desc: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+  func:
+  - VDD_SPI
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 731.8119506835938
+    - 466.7719421386719
+    - 740.8675537109375
+    quote: VDD_SPI/VDD3P3_CPU WPU IE, WPU IO MUX
+- num: 25
+  name: GPIO18
+  type: bidirectional
+  desc: VDD3P3_CPU IO MUX Analog Cont’d on next page
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 15
+    bbox:
+    - 80.16500091552734
+    - 746.4569702148438
+    - 510.002685546875
+    - 770.1575927734375
+    quote: VDD3P3_CPU IO MUX Analog Cont’d on next page
+- num: 26
+  name: GPIO19
+  type: bidirectional
+  desc: VDD3P3_CPU USB_PU IO MUX Analog
+  func:
+  - VDD3P3_CPU
+  - USB_PU
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 103.1279525756836
+    - 510.002685546875
+    - 112.1835708618164
+    quote: VDD3P3_CPU USB_PU IO MUX Analog
+- num: 27
+  name: U0RXD
+  type: bidirectional
+  desc: VDD3P3_CPU IE, WPU IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 117.77295684814453
+    - 466.7719421386719
+    - 126.82857513427734
+    quote: VDD3P3_CPU IE, WPU IO MUX
+- num: 28
+  name: U0TXD
+  type: bidirectional
+  desc: 8 VDD3P3_CPU WPU IO MUX
+  func:
+  - VDD3P3_CPU
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 396.04998779296875
+    - 130.9669647216797
+    - 399.37353515625
+    - 141.47357177734375
+    quote: 8 VDD3P3_CPU WPU IO MUX
+- num: 29
+  name: XTAL_N
+  type: unspecified
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 147.06394958496094
+    - 199.65078735351562
+    - 156.0303497314453
+    quote: XTAL_N
+- num: 30
+  name: XTAL_P
+  type: unspecified
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 161.7089385986328
+    - 199.65078735351562
+    - 170.6753387451172
+    quote: XTAL_P
+- num: 31
+  name: VDDA
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 176.3539581298828
+    - 198.65524291992188
+    - 185.3203582763672
+    quote: VDDA
+- num: 32
+  name: VDDA
+  type: power_in
+  desc: ''
+  func: []
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 190.9989471435547
+    - 198.65524291992188
+    - 199.96534729003906
+    quote: VDDA
+- num: 33
+  name: GND
+  type: power_in
+  desc: Exposed thermal pad (EP), must be connected to GND
+  func: []
+  nc: false
+  cite:
+    page: 16
+    bbox:
+    - 80.16500091552734
+    - 205.64395141601562
+    - 198.65524291992188
+    - 214.6103515625
+    quote: GND
+operating:
+  vdd_min: 3.0
+  vdd_max: 3.6
+  vdd_nominal: 3.3
+  temp_min: -40.0
+  temp_max: 85.0
+  units: V
+abs_max: {}
+features:
+- RISC-V @160MHz
+- Wi-Fi 4 + BLE5
+- 22 GPIO
+- EP must be soldered to GND
+reviewed: true
+extracted_by: rules+tables(deterministic)
+confidence: 0.95
+notes: 引脚表由确定性表格抽取流水线从 PDF p15 抽取（33 pin）。

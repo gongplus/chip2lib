@@ -1,0 +1,104 @@
+mpn: W25Q64JVZPIQ
+package: WSON-8-EP(6x5)
+rules:
+- id: DECOUPLE-VCC
+  kind: decoupling
+  severity: must
+  pins:
+  - '8'
+  text: VCC（引脚 8）每个引脚就近放置 100nF（0402/X7R）去耦电容到地，并在电源入口处并联 1µF~10µF 储能电容；走线先经电容焊盘再进入引脚，过孔就近下地。
+  tags:
+  - decouple
+  - decouple:VCC
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 620.0349731445312
+    - 337.9850158691406
+    - 630.0700073242188
+    quote: Supply
+- id: GND-PLANE
+  kind: ground
+  severity: must
+  pins:
+  - '4'
+  text: 地引脚（4:GND）就近多过孔连接到完整地平面；避免地回路绕行，AGND/DGND 单点汇接。
+  tags:
+  - ground
+  - gnd
+  cite:
+    page: 6
+    bbox:
+    - 108.0199966430664
+    - 547.1949462890625
+    - 312.4610290527344
+    - 557.22998046875
+    quote: GND
+- id: THERMAL-EP
+  kind: thermal
+  severity: must
+  pins:
+  - '9'
+  text: 底部散热焊盘（EP, 引脚 9）必须焊接到 GND 铜皮：布置 3×3~4×4 过孔阵列（Ø0.3mm 孔 / 0.6mm 间距，盖油或塞孔）直达地平面；钢网开窗分格内缩（Chip2Lib 已按 -0.10mm 内缩并圆角）。
+  tags:
+  - thermal
+  - layout
+  - ep
+  cite:
+    page: 68
+    bbox: null
+    quote: Exposed pad is not connected to any internal electrical signals, may be left floating or connected to GND
+- id: POWER-RANGE
+  kind: power
+  severity: must
+  pins: []
+  text: 供电范围：2.7V ~ 3.6V（标称 3.3V）；上电顺序/去耦按上文；严禁超出范围。
+  tags:
+  - power:range
+  cite: null
+- id: ABS-MAX
+  kind: power
+  severity: must
+  pins: []
+  text: '绝对最大额定值（超出可能永久损坏）：VCC: -0.6 to 4.6 V'
+  tags:
+  - power:absmax
+  cite: null
+- id: PULLUP-CS-W25Q64Z
+  kind: pull
+  severity: must
+  pins:
+  - /CS
+  text: /CS(1) 经 10kΩ 上拉至 VCC：防止 MCU 复位/上电期间高阻态误触发 Flash 读写；/CS 走线远离时钟。
+  tags:
+  - pullup
+  - pullup:cs
+  cite:
+    page: 6
+    bbox: null
+    quote: Chip Select Input
+- id: PULLUP-IO23-W25Q64Z
+  kind: pull
+  severity: should
+  pins:
+  - /WP (IO2)
+  - /HOLD or/RESET (IO3)
+  text: /WP(IO2) 与 /HOLD(IO3) 在单线/双线 SPI 模式下未使用时上拉至 VCC（10kΩ），不得悬空；使用 Quad SPI 时由主机驱动。
+  tags:
+  - pullup
+  cite: null
+- id: SPI-ROUTE-W25Q64Z
+  kind: layout
+  severity: should
+  pins:
+  - CLK
+  - DI (IO0)
+  - DO (IO1)
+  text: SPI 走线：CLK 串联 33Ω 阻尼电阻（预留焊盘）、CLK 与 DO/DI 拉开 3W 以上并包地；WSON 封装 EP 下禁止打裸露过孔（数据手册 Note）。
+  tags:
+  - layout
+  cite:
+    page: 68
+    bbox: null
+    quote: Avoid placement of exposed PCB vias under the pad

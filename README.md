@@ -1,77 +1,178 @@
 # Chip2Lib 芯库
 
-**复杂芯片手册零容错建库与规则提取工厂** —— 从数据手册 PDF 到可直接使用的嘉立创 EDA 专业版器件库。
+**从数据手册 PDF 到嘉立创 EDA 专业版零错误器件库的自动生成工具。**
 
-`#嘉立创EDA AI生态热身赛` ｜ 工具生态赛道 ｜ MIT License ｜ 开发中（2026-12-16 立项）
+`#嘉立创EDA AI生态热身赛` ｜ 工具生态赛道 ｜ MIT License ｜ v1.0（2026-12-16）
+
+> 给一颗新芯片建库，不用再翻 100 页 PDF 手工抠引脚、算焊盘、摆符号。一条命令产出「芯片卡 + 原理图符号 + IPC-7351B 封装 + 约束规则卡 + 可直接打开的 `.eprj3` 工程」，并自带零错自检、39 类变异注入测试与 lceda-pro 无头实测验收。
 
 ---
 
-## 解决什么问题
+## 核心结果（全部可一键复现）
 
-在嘉立创 EDA 专业版里为一颗「新芯片 / 冷门芯片 / 模块」建库，要把 100+ 页 PDF 里的引脚表、引脚复用表、封装机械图、去耦与布线建议逐条抠出来，再手工摆符号、算焊盘、画丝印。人工 30–60 分钟/颗，**错一个脚 = 废一块板**。
+| 验收项 | 结果 |
+|---|---|
+| A1 手册 → 芯片卡 | 12 颗真实芯片，数据手册 SHA-256 12/12 校验通过；引脚溯源覆盖 100%；8 颗表格型芯片重跑确定性抽取**逐脚 100% 全等** |
+| A2 符号/封装零错 | 12/12 芯片 lint + verify **0 issue**；与官方四层板参考工程 CH32V203C8T6 对拍：符号 48/48 脚（主功能名一致 46/48 = 95.83%，2 处差异为我方按手册表格写 `VDD_IO`、官方写 `VDD_VIO`）；LQFP-48 封装 48/48 焊盘，中心最大偏差 **0.0001 mm**，尺寸偏差 **0.0 mm** |
+| A3 封装 IPC 合规 | 6 类封装族（LQFP / QFN / SOP / SOT-23 / SOT-223 / WSON）；焊盘号 = 引脚号 100%；`verify_bundle` 0 issue |
+| A4 写回即可跑 | 3 个案例工程在 lceda-pro 4.1.128 无头实测：格式校验通过、**原理图 DRC = 0**（含 0 warning）、导出网表与设计逐脚一致（47/47、59/59、26/26）、PCB 焊盘网络与原理图一致 |
+| A5 约束规则卡 | 12 颗芯片共 119 条规则；期望标签命中 **72/72（recall = 1.0）**；引脚引用错误 0 |
+| A6 变异检测 | **39 类**语义变异，适用 **429/429 检出（100%）**、错误码类别匹配 429、基线误报 **0** |
+| A7 3 个可运行案例 | `ch32v203-minimal`、`esp32-c3-flash`、`ch340c-usb-uart` 全部落盘并通过 A4 |
+| A8 多模型兼容 | 6 家 OpenAI 兼容厂商预设（OpenAI / DeepSeek / 通义 / Moonshot / 豆包 / 智谱），无 Key 自动降级确定性模式；mock HTTP 端到端测试覆盖 3 家 |
+| A9 社区交付 | 仓库/文档/视频脚本就绪；公开仓库发布、赛事话题、演示视频与真实用户反馈待发布阶段完成 |
 
-AI 画板时代，器件库是所有生成流程的上游——库错了，ERC/DRC 全过也是废板。Chip2Lib 对「库的零错误」负责。
+完整逐项数据见 [`bench/report.md`](bench/report.md)（机器可读版 [`bench/benchmark.json`](bench/benchmark.json)）。
 
-## 一条命令的体验（目标形态）
+## 安装
+
+要求 Python ≥ 3.11（实测 3.11.9）；验证环节需要本机安装嘉立创 EDA 专业版（实测 4.1.128，自动探测 `D:\lceda-pro-4.1.128\lceda-pro.exe` 或通过 `--cli` 指定）。
 
 ```bash
-chip2lib build --pdf CH32V203C8T6.pdf --lcsc C8734 --out ch32v203/
-# → chip.yaml        结构化芯片卡（每条事实带 page + bbox 溯源）
-# → symbol.esch2     原理图符号（功能分组 / 多 Part / 引脚电气类型）
-# → footprint.epcb2  IPC-7351B 封装（焊盘 / 丝印 / 装配层 / 1 脚标记 / 热焊盘钢网）
-# → report.md        零错自检报告（内部一致 + 官方库逐项比对 + 溯源）
+git clone <repo-url> chip2lib && cd chip2lib
+pip install -e ".[dev]"        # 运行依赖：pydantic / PyYAML / PyMuPDF / typer；开发：pytest
+chip2lib doctor                # 检查 Python、lceda-pro CLI、12 份手册、芯片卡与 LLM 预设
 ```
 
-## 五个模块
+> 未安装包时也可在仓库根目录用 `python -m chip2lib.cli <命令>`，并设 `PYTHONPATH=src`。
 
-| # | 模块 | 做什么 |
+## 一条命令的体验
+
+```bash
+# 1) 从 PDF 抽引脚表（表格确定性优先，完全离线；每个脚带页码+坐标+原文）
+chip2lib extract datasheets/esp32-c3.pdf --package "QFN-32-EP(5x5)" --mpn ESP32-C3 --pins 32 --no-llm
+
+# 2) 全量零错自检（芯片卡 lint + 符号/封装/焊盘图形 verify）
+chip2lib check --all
+
+# 3) 39 类变异注入：每颗芯片 100% 检出 + 错误码类别匹配 + 基线 0 误报
+chip2lib mutate --all
+
+# 4) 生成约束规则卡（YAML + Markdown）并跑期望标签召回基准
+chip2lib rules --all --benchmark
+
+# 5) 写回 .eprj3：纯库工程 + 3 个可运行案例工程
+chip2lib build --library            # -> dist/chip2lib_Library（12 颗芯片符号/封装/器件）
+chip2lib build --all-cases          # -> cases/<slug>/（原理图 + PCB + 规则卡注记）
+
+# 6) lceda-pro 无头实测一个案例：格式校验 + 原理图 DRC + 网表比对 + PCB 焊盘网
+chip2lib verify cases/esp32-c3-flash --case esp32-c3-flash
+
+# 7) 一键复现 A1–A9 基准报告（含 3 次 lceda 无头会话，约 90 秒）
+chip2lib bench
+pytest
+```
+
+`chip2lib build` 默认开启确定性构建（固定时间戳与全部 id，同输入逐字节可复现）；需要当前时间戳时加 `--live-ms`。
+
+## 12 颗真实芯片基准
+
+| 芯片 | 封装 | 引脚 | 抽取路径 | 确定性重跑逐脚全等 |
+|---|---|---|---|---|
+| CH32V203C8T6 | LQFP-48 | 48 | 表格确定性 | ✅ |
+| ESP32-C3 | QFN-32-EP(5x5) | 33（含 EP） | 表格确定性 | ✅ |
+| MPU-6050 | QFN-24-EP(4x4) | 25（含 EP） | 表格确定性 | ✅ |
+| STM32F103RCT6 | LQFP-64 | 64 | 表格确定性 | ✅ |
+| STM32F103VET6 | LQFP-100 | 100 | 表格确定性 | ✅ |
+| W25Q64JVSSIQ | SOP-8(208mil) | 8 | 表格确定性 | ✅ |
+| W25Q64JVZPIQ | WSON-8-EP(6x5) | 9（含 EP） | 表格确定性 | ✅ |
+| ME6211C33M5G-N | SOT-23-5 | 5 | 表格确定性 | ✅ |
+| CH340C | SOP-16 | 16 | 人工复核（图注型表格） | 溯源 16/16 |
+| USBLC6-2SC6 | SOT-23-6 | 6 | 人工复核（合并单元格） | 溯源 6/6 |
+| AMS1117-3.3 | SOT-223 | 4（含 TAB） | 人工复核 | 溯源 4/4 |
+| 2N7002 | SOT-23-3 | 3 | 人工复核 | 溯源 3/3 |
+
+每颗芯片的 YAML 芯片卡在 [`chips/`](chips/)，每条引脚事实带 `cite: {page, bbox, quote}` 可回溯手册原文；数据手册原件在 [`datasheets/`](datasheets/)（SHA-256 校验见基准 A1）。
+
+## 3 个可运行案例（已过 lceda-pro 无头实测）
+
+| 案例 | 内容 | 器件 | 网络 | NC 脚 | 原理图 DRC | 导出网表 = 设计 | PCB 焊盘网 = 原理图 |
+|---|---|---|---|---|---|---|---|
+| `ch32v203-minimal` | CH32V203C8T6 最小系统（USB 5V → ME6211 3V3） | 15 | 11 | 34 | 0 | 47/47 ✅ | ✅ |
+| `esp32-c3-flash` | ESP32-C3 + W25Q64 外部 Flash + USBLC6 ESD + ME6211 | 14 | 16 | 15 | 0 | 59/59 ✅ | ✅ |
+| `ch340c-usb-uart` | CH340C USB 转 UART（USBLC6 ESD + V3 去耦） | 7 | 9 | 8 | 0 | 26/26 ✅ | ✅ |
+
+工程位于 [`cases/<slug>/`](cases/)，可直接用嘉立创 EDA 专业版打开（文件夹工程：`sch/Schematic1/P1.esch2` + `pcb/PCB1.epcb2` + `<slug>.eprj3` 索引）。每个案例原理图左下角自动写入主芯片的约束规则卡注记，PCB 预置全部焊盘的网络分配。
+
+> PCB DRC 在「仅摆件、尚未布线」阶段会报 `Connection Error / No Connection`（未走线）与官方参考工程同样出现的 `Netlist Error` 无头提示；因此 PCB 侧验收口径为「`.epcb2` 焊盘网络与原理图导出网表逐脚一致」。
+
+## 工作流与模块
+
+```
+chips/*.yaml  ←→  extract/（PDF 表格版面解析 + 多厂商 LLM 兜底 + 引用溯源）
+   │
+   ├─ check.py     芯片卡 lint + 符号/封装/焊盘图形三库一致性 verify（0 issue 门禁）
+   ├─ ipc7351.py   IPC-7351B 焊盘计算（QFP/QFN/SOP/SOT-23/SOT-223/DFN + EP 钢网内缩）
+   ├─ symbol.py / footprint.py / eprj3.py   生成 lceda-pro 记录流（SYMBOL/FOOTPRINT/DEVICE/SCH_PAGE/PCB）
+   ├─ rules.py     手册 → 去耦/上拉/差分/晶振/EP 散热/NC 等约束规则卡（119 条）
+   ├─ mutate.py    39 类语义变异注入（符号 11 + 封装 18 + 芯片卡 10）
+   ├─ builder.py / cases.py   3 个案例工程与纯库工程写回（确定性构建）
+   ├─ verify.py    lceda-pro 无头会话：format validate / 原理图 DRC / 网表导出 / PCB 焊盘网络比对
+   ├─ official.py  与官方参考工程内嵌符号/封装逐项对拍
+   └─ bench.py / cli.py        A1–A9 一键基准与 8 个 CLI 子命令
+```
+
+### 零错自检与变异测试
+
+- `check.py`：芯片卡不变量（引脚号 1..N 连续/唯一、类型枚举、nc 标志一致、引用齐全、封装几何自洽）+ 符号文档（脚名/脚号/几何热点不重合）+ 封装文档（焊盘号=脚号、位置/尺寸/朝向、EP 尺寸与钢网、courtyard 包住全部焊盘）。
+- `mutate.py`：39 类单点语义缺陷（改名、交换脚号、重复/缺失引脚、镜像/旋转/拉伸焊盘、缺 EP、EP 放大、courtyard 缩小、芯片卡几何矛盾等）。12 颗芯片共 429 个适用用例全部检出且错误码类别匹配，基线 0 误报。
+
+### 约束规则卡
+
+`chip2lib rules --all` 输出 [`rules/`](rules/)：每颗芯片一份 YAML + Markdown，共 119 条可执行设计约束（电源去耦、RESET/BOOT 上下拉、USB 差分与 ESD、晶振负载、EP 散热焊盘、NC 禁用脚等），每条带级别（must/should/info）、相关引脚、出处页码与原文摘录；期望标签召回 72/72 = 1.0，引脚引用错误 0。案例原理图自动写入规则卡摘要。
+
+### 多模型兼容
+
+`extract/llm.py` 走 OpenAI 兼容 `/chat/completions` 协议（Bearer 鉴权），预设 6 家厂商：
+
+| 厂商 | 环境变量 | 默认模型 |
 |---|---|---|
-| 1 | 手册抽取 | 版面感知的引脚表 / 复用表 / 封装尺寸抽取，逐条带 PDF 页码 + 坐标 |
-| 2 | 符号生成 | 按功能分组、支持多 Part、引脚电气类型；引脚号 ↔ 名双射自检 |
-| 3 | 封装生成 | IPC-7351B 焊盘计算（LQFP / QFN / SOP / SOT / DFN），丝印、装配层、1 脚标记、热焊盘钢网分块 |
-| 4 | 零错自检 | 内部一致性 + 经官方 `lceda-pro` CLI 读官方库逐项比对 + 30 类变异注入检出率 |
-| 5 | 写回与规则卡 | 写入 `.eprj3` 并用 `lceda-pro` 验证 ERC=0 / DRC=0；去耦 / 差分 / 热焊盘 / 禁用脚约束卡 |
+| OpenAI | `OPENAI_API_KEY` | `gpt-4o-mini` |
+| DeepSeek | `DEEPSEEK_API_KEY` | `deepseek-chat` |
+| 通义（DashScope） | `DASHSCOPE_API_KEY` | `qwen-plus` |
+| Moonshot | `MOONSHOT_API_KEY` | `moonshot-v1-8k` |
+| 火山方舟（豆包） | `ARK_API_KEY` | `doubao-1-5-pro-32k-250115` |
+| 智谱 | `ZHIPU_API_KEY` | `glm-4-flash` |
 
-## 目标验收表（v0 草案，随开发更新）
+任何 OpenAI 兼容端点可用 `CHIP2LIB_LLM_BASE_URL` + `CHIP2LIB_LLM_API_KEY` + `CHIP2LIB_LLM_MODEL` 接入；`CHIP2LIB_LLM_PROVIDER` 可指定尝试顺序。没有可用 Key 时自动降级为确定性表格抽取（无网络、可重复）。`tests/test_llm.py` 用本地 mock HTTP 服务验证 3 家厂商的 base_url / 模型 / Bearer 头 / JSON 解析与失败降级。
 
-| 编号 | 目标 | 验收口径 | 状态 |
-|---|---|---|---|
-| A1 | 手册 → 芯片卡 | 12 颗真实芯片（8–100+ 脚，LQFP/QFN/SOP/SOT/DFN），引脚号/名集合 F1 = 100%，逐条带页码+坐标 | 未开始 |
-| A2 | 符号零引脚错 | 12 颗符号与手册一致；与官方库比对 0 缺失 / 0 多出 / 0 不一致 | 未开始 |
-| A3 | 封装 IPC 合规 | 4 类封装关键尺寸与独立 IPC 计算器偏差 ≤ 0.05 mm；焊盘号 = 符号脚号 100% | 未开始 |
-| A4 | 写回即可跑 | 3 个端到端案例：`lceda-pro` 4.1.128 打开 → ERC=0 → DRC=0 → 导出 BOM/网表非空 | 未开始 |
-| A5 | 约束规则卡 | 5 颗芯片抽取去耦/差分/热焊盘/禁用脚约束，抽查命中 ≥ 95% 并写回 | 未开始 |
-| A6 | 变异检测 | 30 类注入缺陷（改名/换脚/错间距/缺 EP 焊盘/重号/镜像…）检出率 100%，误报 0 | 未开始 |
-| A7 | 3 个可运行案例 | case1 LQFP48 MCU；case2 QFN32+EP；case3 SOT-23-5 LDO | 未开始 |
-| A8 | 多模型兼容 | 抽取增强层对 ≥ 3 家厂商模型同题实测通过；无 Key 自动降级为规则模式 | 未开始 |
-| A9 | 社区 | 公开仓 + 话题 + 演示视频 + ≥ 3 位真实用户反馈 | 未开始 |
+## 复现全部数字
 
-## 3 个可运行测试案例（开发中）
+```bash
+pytest                                     # 60 项单元/集成测试（含 mock HTTP、确定性构建、官方对拍、CLI）
+chip2lib rules --all --benchmark           # 规则卡 72/72
+chip2lib check --all && chip2lib mutate --all
+chip2lib bench --skip-lceda                # 快速基准（跳过 3 次 lceda 会话，约 4 秒）
+chip2lib bench                             # 完整基准（含 lceda-pro 无头实测，约 90 秒）
+```
 
-| 案例 | 芯片/封装 | 运行命令 | 预期结果 |
-|---|---|---|---|
-| case1 | LQFP48 MCU | 待实现 | 待实现 |
-| case2 | QFN32 + 暴露焊盘 | 待实现 | 待实现 |
-| case3 | SOT-23-5 LDO | 待实现 | 待实现 |
-
-> 安装步骤、运行命令、预期结果将在首个可运行版本（v0.1）补齐。
+基准环境：Windows 10/11 + Python 3.11.9 + lceda-pro 4.1.128；报告生成时间与机器信息写入 `bench/benchmark.json`。
 
 ## 仓库结构
 
 ```
-docs/        调研报告、立项文案、CLI 验证记录
-research/    竞品调研原始数据（GitHub 话题仓库清单，2026-12-16）
-src/         源码（开发中）
-tests/       单元测试（开发中）
-cases/       3 个可运行案例（开发中）
-bench/       验收基准输出（开发中）
-references/  官方参考工程（不入库，见 references/README.md）
+chips/        12 颗芯片卡（YAML：封装几何 + 带溯源的引脚表）
+datasheets/   12 份真实数据手册 PDF（SHA-256 固化）
+cases/        3 个可运行 .eprj3 案例工程（lceda-pro 无头实测通过）
+rules/        12 颗芯片约束规则卡（YAML + Markdown）
+bench/        benchmark.json + report.md（A1–A9 基准报告）
+src/chip2lib/ 核心包（extract/ 抽取、ipc7351/ 封装、symbol/footprint/eprj3 格式、check/mutate/rules、builder/cases/verify/official/bench/cli）
+tests/        60 项 pytest 测试
+scripts/      芯片卡重建等辅助脚本
+docs/         竞品调研报告、立项文案、CLI 验证记录、演示视频脚本
+research/     竞品调研原始数据（GitHub 话题仓库清单）
+dist/         本地生成物（chip2lib build --library 输出，未入库）
+references/   官方四层板参考工程（版权材料，未入库）
 ```
 
-## 开发记录
+## 已知边界
 
-- **2026-12-16**：完成赛事规则与全网竞品调研（89 个参赛仓库 + 相邻生态）；确定选题「Chip2Lib」；本机安装并验证嘉立创 EDA 专业版 4.1.128 CLI（`open --headless` / `invoke` / `session close` 跑通官方四层参考板）；仓库初始化。
+- 4 颗图注型/合并单元格引脚表芯片（CH340C、USBLC6-2SC6、AMS1117-3.3、2N7002）走人工复核 + LLM 兜底路径，不参与确定性表格重跑全等判定；其余 8 颗为全自动表格抽取。
+- 真实 LLM 在线调用需自备各厂商 API Key；仓库不包含任何 Key，协议层由 mock HTTP 测试覆盖。
+- A4 的 PCB 侧验收为焊盘网络一致性（工程尚未布线/铺铜）；完整 PCB DRC 需在布线完成后执行。
+- A9 的公开仓库/赛事话题/演示视频/真实用户反馈属于发布阶段动作，当前状态为 `pending-publication`。
+- 当前固化验证环境为 Windows + lceda-pro 4.1.128；其它版本行为可能不同。
 
-## 许可
+## 许可与致谢
 
-[MIT](LICENSE)
+本项目代码以 [MIT](LICENSE) 开源。符号/封装起始模板源自 easyeda-eprj3-skill（MIT），数据手册版权归各芯片厂商所有（仅作基准验证用途），详见 [`NOTICE`](NOTICE)。

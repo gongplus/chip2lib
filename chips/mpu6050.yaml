@@ -1,0 +1,394 @@
+mpn: MPU-6050
+manufacturer: TDK InvenSense
+lcsc: C24112
+category: IMU 六轴传感器
+description: 6-axis MEMS IMU (3-axis gyro + 3-axis accel), I2C, QFN-24 4x4
+datasheet:
+  file: datasheets/mpu6050.pdf
+  sha256: a4fdf69590b8cbab1cf0a5bcd359327b0ac022061fb233855aff2e191e7e3584
+  pages: 52
+  title: MPU-6000/MPU-6050 Product Specification PS-MPU-6000A-00 Rev 3.4
+  url: https://datasheet.lcsc.com/datasheet/pdf/bba2ae92bee94263bbad2d14bc8967f1.pdf?productCode=C24112
+  lcsc: C24112
+  vendor: TDK InvenSense
+package:
+  name: QFN-24-EP(4x4)
+  family: qfn
+  pin_count: 24
+  pitch: 0.5
+  body_w: 4.0
+  body_l: 4.0
+  lead_width: 0.25
+  lead_length: 0.35
+  body_h: 0.9
+  ep_w: 2.7
+  ep_l: 2.6
+  thermal_pad: true
+  density: B
+  source: 'datasheet p42 11.3 Pad Dimensions: D/E=4.00, D2=2.70, E2=2.60, e=0.50, b=0.25, L=0.35'
+  cite:
+    page: 42
+    quote: D 4.00 E 4.00 D2 Exposed Pad Width 2.70 E2 Exposed Pad Length 2.60 e 0.50
+pins:
+- num: 1
+  name: CLKIN
+  type: unspecified
+  desc: external reference clock input. Connect to GND if unused.
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 154.8638153076172
+    - 552.3372192382812
+    - 163.8284149169922
+    quote: external reference clock input. Connect to GND if unused.
+- num: 2
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 3
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 4
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 5
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 6
+  name: AUX_DA
+  type: unspecified
+  desc: master serial data, for connecting to external sensors
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 166.09877014160156
+    - 514.6246948242188
+    - 176.3083953857422
+    quote: master serial data, for connecting to external sensors
+- num: 7
+  name: AUX_CL
+  type: unspecified
+  desc: Master serial clock, for connecting to external sensors
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 178.4588165283203
+    - 517.2537841796875
+    - 188.6683807373047
+    quote: Master serial clock, for connecting to external sensors
+- num: 8
+  name: VLOGIC
+  type: power_in
+  desc: I/O supply voltage
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 204.54380798339844
+    - 402.1382751464844
+    - 213.50840759277344
+    quote: I/O supply voltage
+- num: 9
+  name: AD0
+  type: unspecified
+  desc: Slave Address LSB (AD0)
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 79.94400024414062
+    - 228.01881408691406
+    - 418.7076110839844
+    - 238.22837829589844
+    quote: Slave Address LSB (AD0)
+- num: 10
+  name: REGOUT
+  type: unspecified
+  desc: filter capacitor connection
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 241.7438201904297
+    - 441.10009765625
+    - 250.7084197998047
+    quote: filter capacitor connection
+- num: 11
+  name: FSYNC
+  type: unspecified
+  desc: synchronization digital input. Connect to GND if unused.
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 254.13377380371094
+    - 537.3284301757812
+    - 263.0983581542969
+    quote: synchronization digital input. Connect to GND if unused.
+- num: 12
+  name: INT
+  type: unspecified
+  desc: digital output (totem pole or open-drain)
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 266.4938049316406
+    - 485.6357116699219
+    - 275.4584045410156
+    quote: digital output (totem pole or open-drain)
+- num: 13
+  name: VDD
+  type: power_in
+  desc: supply voltage and Digital I/O supply voltage
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 278.8537902832031
+    - 495.91668701171875
+    - 287.8183898925781
+    quote: supply voltage and Digital I/O supply voltage
+- num: 14
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 15
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 16
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 17
+  name: NC
+  type: no_connect
+  desc: internally connected. May be used for PCB trace routing.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 58.79999923706055
+    - 390.3337707519531
+    - 105.52045440673828
+    - 408.53839111328125
+    quote: internally connected. May be used for PCB trace routing.
+- num: 18
+  name: GND
+  type: power_in
+  desc: supply ground
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 291.3337707519531
+    - 388.7034912109375
+    - 300.2983703613281
+    quote: supply ground
+- num: 19
+  name: RESV
+  type: no_connect
+  desc: Do not connect.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 71.06400299072266
+    - 303.69378662109375
+    - 408.2888488769531
+    - 312.65838623046875
+    quote: Do not connect.
+- num: 20
+  name: CPOUT
+  type: unspecified
+  desc: pump capacitor connection
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 316.05377197265625
+    - 437.674560546875
+    - 325.01837158203125
+    quote: pump capacitor connection
+- num: 21
+  name: RESV
+  type: no_connect
+  desc: Do not connect.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 71.06400299072266
+    - 303.69378662109375
+    - 408.2888488769531
+    - 312.65838623046875
+    quote: Do not connect.
+- num: 22
+  name: RESV
+  type: no_connect
+  desc: Do not connect.
+  func: []
+  nc: true
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 328.5337829589844
+    - 408.2888488769531
+    - 337.4983825683594
+    quote: Do not connect.
+- num: 23
+  name: SCL
+  type: unspecified
+  desc: serial clock (SCL)
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 352.0088195800781
+    - 389.31341552734375
+    - 362.2183837890625
+    quote: serial clock (SCL)
+- num: 24
+  name: SDA
+  type: unspecified
+  desc: serial data (SDA)
+  func: []
+  nc: false
+  cite:
+    page: 21
+    bbox:
+    - 77.78399658203125
+    - 376.84881591796875
+    - 387.69012451171875
+    - 387.0583801269531
+    quote: serial data (SDA)
+- num: 25
+  name: EP
+  type: power_in
+  desc: Exposed pad (D2=2.70, E2=2.60 mm); connect to GND per datasheet
+  func: []
+  nc: false
+  cite:
+    page: 1
+    quote: Exposed pad / thermal pad
+operating:
+  vdd_min: 2.375
+  vdd_max: 3.46
+  vdd_nominal: 3.3
+  temp_min: -40.0
+  temp_max: 85.0
+  units: V
+abs_max: {}
+features:
+- 3-axis gyro + 3-axis accelerometer
+- I2C @400kHz
+- VDD 2.375-3.46V, VLOGIC 1.71V-VDD
+- 10,000g shock tolerant
+reviewed: true
+extracted_by: rules+tables(deterministic)
+confidence: 0.884
+notes: 引脚表由确定性表格抽取流水线从 PDF p21 抽取（24 pin）。
