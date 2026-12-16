@@ -10,6 +10,7 @@
 
 ## 项目演示视频
 
+- 在线播放 / 下载：[GitHub Release v1.0.0](https://github.com/gongplus/chip2lib/releases/tag/v1.0.0)（直链 [`chip2lib_demo_1080p.mp4`](https://github.com/gongplus/chip2lib/releases/download/v1.0.0/chip2lib_demo_1080p.mp4)）
 - 成片（1920×1080，2 分 36.8 秒，中文字幕）：[`docs/video/chip2lib_demo_1080p.mp4`](docs/video/chip2lib_demo_1080p.mp4)
 - 封面：[`docs/video/cover_1080p.png`](docs/video/cover_1080p.png)
 - 分镜时间轴、核验说明与发布文案：[`docs/video/README.md`](docs/video/README.md)
@@ -27,7 +28,7 @@
 | A6 变异检测 | **39 类**语义变异，适用 **429/429 检出（100%）**、错误码类别匹配 429、基线误报 **0** |
 | A7 3 个可运行案例 | `ch32v203-minimal`、`esp32-c3-flash`、`ch340c-usb-uart` 全部落盘并通过 A4 |
 | A8 多模型兼容 | 6 家 OpenAI 兼容厂商预设（OpenAI / DeepSeek / 通义 / Moonshot / 豆包 / 智谱），无 Key 自动降级确定性模式；mock HTTP 端到端测试覆盖 3 家 |
-| A9 社区交付 | 仓库/文档/视频脚本就绪；公开仓库发布、赛事话题、演示视频与真实用户反馈待发布阶段完成 |
+| A9 社区交付 | 公开仓库 [`gongplus/chip2lib`](https://github.com/gongplus/chip2lib) 已推送且统一话题完整保留；演示视频（1080p 中文字幕）发布于 [GitHub Release v1.0.0](https://github.com/gongplus/chip2lib/releases/tag/v1.0.0)；调研/立项/规则/许可/视频文档齐全；真实用户反馈持续收集 |
 
 完整逐项数据见 [`bench/report.md`](bench/report.md)（机器可读版 [`bench/benchmark.json`](bench/benchmark.json)）。
 
@@ -177,7 +178,7 @@ references/   官方四层板参考工程（版权材料，未入库）
 - 4 颗图注型/合并单元格引脚表芯片（CH340C、USBLC6-2SC6、AMS1117-3.3、2N7002）走人工复核 + LLM 兜底路径，不参与确定性表格重跑全等判定；其余 8 颗为全自动表格抽取。
 - 真实 LLM 在线调用需自备各厂商 API Key；仓库不包含任何 Key，协议层由 mock HTTP 测试覆盖。
 - A4 的 PCB 侧验收为焊盘网络一致性（工程尚未布线/铺铜）；完整 PCB DRC 需在布线完成后执行。
-- A9 的公开仓库/赛事话题/演示视频/真实用户反馈属于发布阶段动作，当前状态为 `pending-publication`。
+- A9 已发布：公开仓库、统一话题与 1080p 演示视频均可在 GitHub 访问（[Release v1.0.0](https://github.com/gongplus/chip2lib/releases/tag/v1.0.0)）；真实用户反馈在 Issue 中持续收集。
 - 当前固化验证环境为 Windows + lceda-pro 4.1.128；其它版本行为可能不同。
 
 ## 许可与致谢

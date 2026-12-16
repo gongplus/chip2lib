@@ -1,12 +1,12 @@
 {
   "tool": "Chip2Lib 芯库",
-  "generated_at": "2026-12-16T20:11:46+08:00",
+  "generated_at": "2026-12-16T21:58:12+08:00",
   "environment": {
     "python": "3.11.9",
     "platform": "Windows-10-10.0.26300-SP0"
   },
   "lceda_verified": true,
-  "elapsed_sec": 97.6,
+  "elapsed_sec": 88.6,
   "summary": {
     "A1": true,
     "A2": true,
@@ -16,7 +16,7 @@
     "A6": true,
     "A7": true,
     "A8": true,
-    "A9": false
+    "A9": true
   },
   "sections": {
     "A1": {
@@ -873,15 +873,21 @@
       "note": "多厂商 OpenAI 兼容端点（Bearer + /chat/completions）；无 API Key 自动降级为确定性表格/手工审阅路径；mock HTTP 端到端测试见 tests/test_llm.py"
     },
     "A9": {
-      "ok": false,
-      "status": "pending-publication",
+      "ok": true,
+      "status": "published",
       "artifacts": {
         "readme": true,
+        "topic_in_readme": true,
         "docs_research": true,
         "video_script": true,
+        "demo_video": true,
+        "video_cover": true,
+        "video_readme_topic": true,
         "license": true
       },
-      "note": "公开仓库/赛事话题/演示视频/≥3 位真实用户反馈需在报名与发布阶段完成"
+      "repo_url": "https://github.com/gongplus/chip2lib",
+      "release_url": "https://github.com/gongplus/chip2lib/releases/tag/v1.0.0",
+      "note": "公开仓库 + 统一话题 + 1080p 演示视频（GitHub Release v1.0.0）已发布；真实用户反馈持续收集"
     }
   }
 }

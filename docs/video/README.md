@@ -2,6 +2,13 @@
 
 `#嘉立创EDA AI生态热身赛` ｜ 工具生态赛道
 
+## 在线播放与发布
+
+- 发布页：[GitHub Release v1.0.0](https://github.com/gongplus/chip2lib/releases/tag/v1.0.0)
+- 视频直链：[`chip2lib_demo_1080p.mp4`](https://github.com/gongplus/chip2lib/releases/download/v1.0.0/chip2lib_demo_1080p.mp4)
+- 封面直链：[`cover_1080p.png`](https://github.com/gongplus/chip2lib/releases/download/v1.0.0/cover_1080p.png)
+- 发布简介完整保留统一话题 `#嘉立创EDA AI生态热身赛`；公开仓库 README 同步保留该话题。
+
 ## 文件
 
 | 文件 | 说明 |

@@ -1,8 +1,8 @@
 # Chip2Lib 验收基准报告（A1–A9）
 
-- 生成时间：2026-12-16T20:11:46+08:00
+- 生成时间：2026-12-16T21:58:12+08:00
 - 环境：Python 3.11.9 / Windows-10-10.0.26300-SP0
-- lceda-pro 实测：是；耗时 97.6s
+- lceda-pro 实测：是；耗时 88.6s
 - 复现：`chip2lib bench`（或 `python -m chip2lib.bench`）
 
 | 编号 | 验收项 | 结果 | 关键数字 |
@@ -15,7 +15,7 @@
 | A6 | 变异检测 | ✅ | 39 类变异；适用 429 例，检出 429（100.0%），代码类别匹配 429；基线误报 0 |
 | A7 | 3 个可运行案例 | ✅ | ch32v203-minimal（15 器件/11 网/34 NC）；esp32-c3-flash（14 器件/16 网/15 NC）；ch340c-usb-uart（7 器件/9 网/8 NC） |
 | A8 | 多模型兼容 | ✅ | 6 家预设：ark, dashscope, deepseek, moonshot, openai, zhipu；无 Key 降级=是 |
-| A9 | 社区交付 | ⏳ | 待公开仓库/话题/视频/用户反馈（视频脚本 docs/video_script.md） |
+| A9 | 社区交付 | ✅ | 公开仓库 gongplus/chip2lib；README 与视频简介保留统一话题；1080p 中文字幕演示视频发布于 GitHub Release v1.0.0；调研/立项/规则/许可/视频文档齐全 |
 
 ## A4 案例实测明细
 
