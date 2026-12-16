@@ -1,6 +1,8 @@
 """无头验证报告解析器：网表归一化、设计网表比对、PCB 焊盘网解析、报告汇总。"""
 from __future__ import annotations
 
+from pathlib import Path
+
 from chip2lib.verify import (
     compare_design_nets,
     compare_pin_nets,
@@ -76,6 +78,46 @@ def test_drc_errors_shapes():
     assert drc_errors({"problems": ["a"]}) == ["a"]
     assert drc_errors([{"a": 1}]) == [{"a": 1}]
     assert drc_errors({"weird": 1}) == [{"weird": 1}]
+
+
+def test_lceda_paths_are_absolute_for_relative_inputs(tmp_path, monkeypatch):
+    """CLI 子进程 cwd 是临时目录：相对路径必须在调用前解析为绝对路径。"""
+    from chip2lib.lceda import LcedaCli
+
+    calls = []
+
+    class FakeCli(LcedaCli):
+        def __init__(self):
+            self.bin = "lceda-pro"
+            self.scratch = tmp_path
+
+        def run(self, args, timeout=120):
+            calls.append(list(args))
+            if args and args[0] == "format":
+                return {"ok": True, "value": {"ok": True, "summary": {}, "problems": []}}
+            if args and args[0] == "open":
+                return {"ok": True, "value": {"sessionId": "s1"}}
+            return {"ok": True, "value": {}}
+
+    monkeypatch.chdir(tmp_path)
+    proj = tmp_path / "case"
+    (proj / "sch").mkdir(parents=True)
+    f = proj / "sch" / "P1.esch2"
+    f.write_text("x", encoding="utf-8")
+    cli = FakeCli()
+    cli.format_validate("case/sch/P1.esch2")
+    assert calls[-1][0] == "format"
+    file_arg = calls[-1][calls[-1].index("--file") + 1]
+    assert Path(file_arg).is_absolute() and Path(file_arg).exists()
+    rep = cli.validate_project_files("case")
+    assert "sch\\P1.esch2" in rep or "sch/P1.esch2" in rep
+    assert all(v["ok"] for v in rep.values())
+    # open 相对目录也要解析为绝对工程文件路径
+    from pathlib import Path as _P
+    sid = cli.open("case")
+    assert sid == "s1"
+    open_call = next(c for c in calls if c[0] == "open")
+    assert _P(open_call[open_call.index("--path") + 1]).is_absolute()
 
 
 def test_summarize_report_strips_big_fields():

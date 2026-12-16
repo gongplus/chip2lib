@@ -166,7 +166,7 @@ def compare_pin_nets(sch: dict[str, dict[str, str]], pcb: dict[str, dict[str, st
 def verify_project(project_dir: str | Path, *, cli: LcedaCli | None = None,
                    timeout: int = 180) -> dict:
     """对一个 .eprj3 工程做完整验证，返回可序列化报告。"""
-    d = Path(project_dir)
+    d = Path(project_dir).resolve()
     cli = cli or LcedaCli()
     fmt = cli.validate_project_files(d)
     report: dict[str, Any] = {

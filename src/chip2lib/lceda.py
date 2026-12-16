@@ -99,12 +99,14 @@ class LcedaCli:
         return None
 
     def format_validate(self, file: str | Path, max_problems: int = 50) -> dict:
-        env = self.run(["format", "validate", "--file", str(file), "--max-problems", str(max_problems)], timeout=60)
+        # CLI 子进程的 cwd 是临时目录，必须传绝对路径，否则相对路径会找不到文件
+        p = Path(file).resolve()
+        env = self.run(["format", "validate", "--file", str(p), "--max-problems", str(max_problems)], timeout=60)
         return env
 
     # ---- 会话 -----------------------------------------------------------
     def open(self, project_path: str | Path, headless: bool = True, timeout: float = 120) -> str:
-        p = Path(project_path)
+        p = Path(project_path).resolve()
         if p.is_dir():
             idx = sorted(p.glob("*.eprj3"))
             if idx:
@@ -149,7 +151,7 @@ class LcedaCli:
     # ---- 常用封装 -------------------------------------------------------
     def validate_project_files(self, project_dir: str | Path) -> dict[str, dict]:
         """对工程内所有 .esch2 / .epcb2 / .ecfg 跑 format validate。"""
-        d = Path(project_dir)
+        d = Path(project_dir).resolve()
         out: dict[str, dict] = {}
         for f in sorted(list(d.rglob("*.esch2")) + list(d.rglob("*.epcb2")) + list(d.rglob("*.ecfg"))):
             env = self.format_validate(f)

@@ -139,7 +139,7 @@ chips/*.yaml  ←→  extract/（PDF 表格版面解析 + 多厂商 LLM 兜底 +
 ## 复现全部数字
 
 ```bash
-pytest                                     # 60 项单元/集成测试（含 mock HTTP、确定性构建、官方对拍、CLI）
+pytest                                     # 61 项单元/集成测试（含 mock HTTP、确定性构建、官方对拍、路径解析、CLI）
 chip2lib rules --all --benchmark           # 规则卡 72/72
 chip2lib check --all && chip2lib mutate --all
 chip2lib bench --skip-lceda                # 快速基准（跳过 3 次 lceda 会话，约 4 秒）
@@ -157,7 +157,7 @@ cases/        3 个可运行 .eprj3 案例工程（lceda-pro 无头实测通过�
 rules/        12 颗芯片约束规则卡（YAML + Markdown）
 bench/        benchmark.json + report.md（A1–A9 基准报告）
 src/chip2lib/ 核心包（extract/ 抽取、ipc7351/ 封装、symbol/footprint/eprj3 格式、check/mutate/rules、builder/cases/verify/official/bench/cli）
-tests/        60 项 pytest 测试
+tests/        61 项 pytest 测试
 scripts/      芯片卡重建等辅助脚本
 docs/         竞品调研报告、立项文案、CLI 验证记录、演示视频脚本
 research/     竞品调研原始数据（GitHub 话题仓库清单）
