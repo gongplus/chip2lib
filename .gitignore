@@ -1,0 +1,15 @@
+# 不提交到仓库的内容
+references/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+tmp/
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/
+.pytest_cache/

@@ -1,0 +1,1371 @@
+[
+  {
+    "full_name": "staystrongluo-eng/lceda-layout-skill",
+    "stargazers_count": 97,
+    "forks_count": 10,
+    "created_at": "2026-12-10T05:59:45Z",
+    "pushed_at": "2026-12-14T16:23:23Z",
+    "size": 5898,
+    "language": "Python",
+    "description": "立创 EDA 工程级绘板 Skill：规则驱动的嘉立创EDA专业版 AI 画板全流程规范、CLI 闭环与原生工程量化验收工具 #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "gjjjjjjjjjy/easyboard",
+    "stargazers_count": 42,
+    "forks_count": 2,
+    "created_at": "2026-12-06T15:40:31Z",
+    "pushed_at": "2026-12-16T09:15:33Z",
+    "size": 116903,
+    "language": "Python",
+    "description": "EasyBoard：硬件全流程 Agent。说出想要的板子，Agent 在嘉立创 EDA 专业版中完成方案、选型、原理图、仿真、PCB 与软件编写，烧录固件，每一步核对、出错自动调试的闭环Agent流程。在线展示demo已开放，欢迎共创！  #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "yakiooo/eda-diff-mcp",
+    "stargazers_count": 32,
+    "forks_count": 0,
+    "created_at": "2026-12-04T02:55:08Z",
+    "pushed_at": "2026-12-07T05:23:33Z",
+    "size": 25523,
+    "language": "Python",
+    "description": "给 .eprj3 工程做结构化版本 diff + 高风险变更审查的 MCP/CLI 工具（嘉立创EDA AI生态热身赛）",
+    "license": null
+  },
+  {
+    "full_name": "minrbook/boardproof-agent",
+    "stargazers_count": 17,
+    "forks_count": 3,
+    "created_at": "2026-12-06T02:35:39Z",
+    "pushed_at": "2026-12-14T01:41:02Z",
+    "size": 39950,
+    "language": "Python",
+    "description": "BoardProof 板证：面向 AI/人工生成 PCB 设计的可信验证 Agent（嘉立创EDA AI生态热身赛 · AI Agent 赛道）",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "linxi27667/agent-eda-flow",
+    "stargazers_count": 12,
+    "forks_count": 2,
+    "created_at": "2026-12-05T07:38:38Z",
+    "pushed_at": "2026-12-15T08:31:54Z",
+    "size": 5976,
+    "language": "Python",
+    "description": "面向AI Agent与嘉立创EDA专业版(.eprj3/.epro2)的硬件工程与验证MCP平台(50 CLI/53 MCP + v3.9.0伴生扩展)：A4/A3零重叠原理图、17套叠层SI/PI、约束布局布线与多候选优化、RS-274X实铜LVS与四源签核、受控ngspice数值验收与模块契约 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Absurdity233/PhysPCB-Agent",
+    "stargazers_count": 6,
+    "forks_count": 0,
+    "created_at": "2026-12-10T11:23:39Z",
+    "pushed_at": "2026-12-15T10:49:47Z",
+    "size": 14118,
+    "language": "Python",
+    "description": "PhysPCB-Agent(铜场智修)：面向嘉立创EDA(.eprj3 + CLI)的物理场感知PCB自动精修与事务级原地自愈Agent #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "JLCproject-hardwareengineer/hardwareengineer",
+    "stargazers_count": 3,
+    "forks_count": 0,
+    "created_at": "2026-12-04T03:22:19Z",
+    "pushed_at": "2026-12-14T02:47:04Z",
+    "size": 26974,
+    "language": "Python",
+    "description": "the  hardwareengineer for JLC #嘉立创EDA #AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "HAJImi0507/jlceda-board-agent",
+    "stargazers_count": 3,
+    "forks_count": 0,
+    "created_at": "2026-12-11T10:11:26Z",
+    "pushed_at": "2026-12-11T10:11:55Z",
+    "size": 605,
+    "language": "Python",
+    "description": "首板故障反推与软硬物理联合诊断 Agent（#嘉立创EDA AI生态热身赛 · AI Agent 赛道）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Dekeo/EDA-Persona-Layout",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-12-10T13:18:20Z",
+    "pushed_at": "2026-12-13T15:18:29Z",
+    "size": 986,
+    "language": "Python",
+    "description": "多智能体硬件协同设计系统 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "wdfdsyhb/pincontract",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-12-04T02:40:03Z",
+    "pushed_at": "2026-12-16T01:08:39Z",
+    "size": 35028,
+    "language": "Python",
+    "description": "从嘉立创EDA原理图网表反向生成固件引脚契约，再反查漂移 | #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "1demon5/refit",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "created_at": "2026-12-04T15:53:16Z",
+    "pushed_at": "2026-12-15T11:03:31Z",
+    "size": 10979,
+    "language": "Python",
+    "description": "原理图级工程改版 Agent —— 给一个已有 .eprj3 工程和一句改版意图，自动完成器件换型、引脚重映射、三端联动与 ECO 输出。嘉立创EDA AI 生态热身赛参赛项目。",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "baihanna926-ctrl/PinBridge-Agent",
+    "stargazers_count": 1,
+    "forks_count": 1,
+    "created_at": "2026-12-04T01:14:59Z",
+    "pushed_at": "2026-12-14T02:35:23Z",
+    "size": 976,
+    "language": "Python",
+    "description": "#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "hyr106/assertboard",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-05T02:51:53Z",
+    "pushed_at": "2026-12-16T08:57:30Z",
+    "size": 5263,
+    "language": "Python",
+    "description": "AssertBoard — 断言式板级验收 Agent #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "WeiZhuoFeng/jlc-review-agent",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-08T14:29:35Z",
+    "pushed_at": "2026-12-15T16:54:11Z",
+    "size": 1145,
+    "language": "Python",
+    "description": "AI 驱动硬件设计审查与增量改版 Agent · #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "luozhengyou680-rgb/easyeda-impedance",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-10T01:16:59Z",
+    "pushed_at": "2026-12-16T01:33:08Z",
+    "size": 3511,
+    "language": "Python",
+    "description": "AI 叠层与受控阻抗规划助手（嘉立创EDA / EasyEDA Pro）#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "aidileide/eprj3-eco-pilot",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-05T08:06:51Z",
+    "pushed_at": "2026-12-15T15:02:33Z",
+    "size": 7629,
+    "language": "Python",
+    "description": "嘉立创 .eprj3 投产前「排雷 + SMT 省钱 + 受控改版」AI 自愈平台 (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "bac213/JLC-Easy-EDA-Pi-Agents",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-09T13:49:06Z",
+    "pushed_at": "2026-12-15T14:23:49Z",
+    "size": 4490,
+    "language": "TypeScript",
+    "description": "#嘉立创EDA AI生态热身赛 | AI-driven multi-agent hardware engineering platform for EasyEDA Pro (JLCEDA) — selection, local hybrid RAG parts memory, schematic auto-routing & audit",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "zkycqs/jlc-dfm-craft",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-11T09:48:07Z",
+    "pushed_at": "2026-12-15T09:01:57Z",
+    "size": 4086,
+    "language": "Python",
+    "description": "JLC-DFM Craft: 面向嘉立创工艺约束的 AI 自动化 PCB 文创与硬件原型设计 Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "YS-makera/zhuomo",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-14T07:59:40Z",
+    "pushed_at": "2026-12-15T15:58:19Z",
+    "size": 135,
+    "language": "Python",
+    "description": "【开发中 Pre-alpha】琢磨 Zhuomo · 嘉立创EDA 专业版投板前检查与安全局部修复 CLI + Agent Skill（#嘉立创EDA AI生态热身赛）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "yuki-z1/pinbridge-eda",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-03T16:00:12Z",
+    "pushed_at": "2026-12-16T08:57:58Z",
+    "size": 2140,
+    "language": "Python",
+    "description": "面向嘉立创EDA专业版的原理图到嵌入式引脚定义、板级自检代码与改版同步 AI Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "huicishengbodebianfu/eco-copilot",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-06T04:35:24Z",
+    "pushed_at": "2026-12-13T01:03:00Z",
+    "size": 684,
+    "language": "JavaScript",
+    "description": "改板参谋 / eco-copilot：读嘉立创EDA .eprj3 工程、做换型改版，并在动铜前预判可布通性。嘉立创EDA AI生态热身赛参赛作品。",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "2737439821/circuit-bricks",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-04T10:31:30Z",
+    "pushed_at": "2026-12-07T11:02:02Z",
+    "size": 896,
+    "language": "TypeScript",
+    "description": "可验证的电路模块经验库 + AI 模块化出板 Agent，基于嘉立创EDA专业版。#嘉立创EDA AI生态热身赛 #嘉立创EDA CLI API AI硬件开发工具生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "tangyu2005/pinpact",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "created_at": "2026-12-10T01:53:31Z",
+    "pushed_at": "2026-12-16T04:32:29Z",
+    "size": 6378,
+    "language": "Python",
+    "description": "PinPact（引脚契约）· 读取嘉立创EDA CLI / .eprj3 工程与固件源码，检查软硬件引脚是否对得上：报引脚脱钩、strapping 误用、模组 PSRAM/Flash 冲突，生成补丁与 pins.h 并自动复检 · 嘉立创EDA AI 生态热身赛参赛作品",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "3054484885/eda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T06:50:51Z",
+    "pushed_at": "2026-12-16T07:55:07Z",
+    "size": 5218,
+    "language": "Python",
+    "description": "#嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "HAJImi0507/stm32-i2c-debug-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T14:21:00Z",
+    "pushed_at": "2026-12-05T14:22:51Z",
+    "size": 15,
+    "language": "Python",
+    "description": "STM32 I2C 联调助手 · 嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "09350935/pcb-testpoint-guide",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-13T04:50:21Z",
+    "pushed_at": "2026-12-13T04:51:44Z",
+    "size": 3661,
+    "language": "Python",
+    "description": "PCB 测点标注助手 · 嘉立创 EDA AI 生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "yanxu234/hardware-brief-normalizer",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-14T09:43:10Z",
+    "pushed_at": "2026-12-14T09:43:38Z",
+    "size": 9,
+    "language": "Python",
+    "description": "嘉立创EDA AI生态热身赛 - AI Agent赛道参赛作品",
+    "license": null
+  },
+  {
+    "full_name": "lovelyy1022-zjh/LCE-SpecGuard",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-09T05:18:32Z",
+    "pushed_at": "2026-12-15T11:20:49Z",
+    "size": 649,
+    "language": "Python",
+    "description": "嘉立创EDA AI生态热身赛：lceda-pro CLI + Source API 工程化实践",
+    "license": null
+  },
+  {
+    "full_name": "billforaicl-wq/eco-sentinel",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-10T15:02:07Z",
+    "pushed_at": "2026-12-11T15:23:16Z",
+    "size": 56,
+    "language": "Python",
+    "description": "改版哨兵 ECO Sentinel：嘉立创EDA AI生态热身赛 AI Agent 赛道",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "aaawaguejitan-design/bom-master",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T02:37:39Z",
+    "pushed_at": "2026-12-13T12:44:49Z",
+    "size": 75,
+    "language": "Python",
+    "description": "BOM Master · 原理图进，料单出 | 嘉立创EDA AI生态热身赛参赛作品",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "liujinwen0808/CircuitForge-AI",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T05:04:17Z",
+    "pushed_at": "2026-12-08T15:42:31Z",
+    "size": 5909,
+    "language": "Python",
+    "description": "Constraint-driven deterministic multi-AI hardware design & controlled revision workflow for JLCEDA Pro (#嘉立创EDA AI生态热身赛)",
+    "license": null
+  },
+  {
+    "full_name": "682012/jlc-eprj3-doctor",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T05:29:33Z",
+    "pushed_at": "2026-12-06T05:29:44Z",
+    "size": 72,
+    "language": "Python",
+    "description": "EasyEDA Pro .eprj3 offline ERC/DFM/BOM linter, semantic diff, Agent Skill & MCP Server (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Z-zlt/dfm-guard",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-09T05:06:22Z",
+    "pushed_at": "2026-12-09T05:11:16Z",
+    "size": 25,
+    "language": "Python",
+    "description": "AI 驱动的嘉立创EDA 可制造性（DFM）检查 Agent · #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "SPIDER-zl/coppertwin",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T09:30:16Z",
+    "pushed_at": "2026-12-08T09:34:37Z",
+    "size": 6,
+    "language": null,
+    "description": "Evidence-first SI/PI pre-layout review for EasyEDA Pro .eprj3, with MCP andAgent Skill integration. #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "wafchg/MyEDA-Skill",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T03:29:02Z",
+    "pushed_at": "2026-12-14T04:21:54Z",
+    "size": 472,
+    "language": "Python",
+    "description": "面向嘉立创EDA的 MyEDA 标准化电路设计 Skill（#嘉立创EDA AI生态热身赛）",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "qaq1986/eprj-doctor",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-15T10:02:20Z",
+    "pushed_at": "2026-12-15T14:25:28Z",
+    "size": 1695,
+    "language": "Python",
+    "description": "嘉立创EDA AI生态热身赛参赛项目：.eprj3 工程体检与增量审阅工具",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "xu2007yj/easyeco",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T14:00:12Z",
+    "pushed_at": "2026-12-08T14:14:13Z",
+    "size": 759,
+    "language": "HTML",
+    "description": "EasyECO: 嘉立创EDA受控工程改版与闭环验证 Agent（#嘉立创EDA AI生态热身赛）",
+    "license": null
+  },
+  {
+    "full_name": "snsididjdjsjsj/lceda-art2pcb",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T15:23:03Z",
+    "pushed_at": "2026-12-10T12:58:30Z",
+    "size": 27170,
+    "language": "Python",
+    "description": "AI-driven native JLCEDA Pro (.eprj3) art PCB workflow, Agent Skill, MCP server, and studio for beginners (#嘉立创EDA AI生态热身赛)",
+    "license": null
+  },
+  {
+    "full_name": "yuanshen1145/wishboard",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T12:00:31Z",
+    "pushed_at": "2026-12-08T12:00:52Z",
+    "size": 4,
+    "language": null,
+    "description": "愿板 WishBoard：仿真闭环验证的许愿式硬件开发 Agent #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Killuazyt/lceda-ldo-substitute-checker",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T12:17:59Z",
+    "pushed_at": "2026-12-13T08:09:58Z",
+    "size": 200,
+    "language": "Python",
+    "description": "嘉立创 EDA AI 生态热身赛参赛项目：贴片缺料时的 LDO 替代料核验助手",
+    "license": null
+  },
+  {
+    "full_name": "LZYBLXR/layout-copilot",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T10:36:39Z",
+    "pushed_at": "2026-12-09T03:19:40Z",
+    "size": 105,
+    "language": "JavaScript",
+    "description": "布线参谋 LayoutCopilot —— 面向 PCB Layout 的 AI 评审与修复助手（嘉立创EDA AI 生态热身赛）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "zhangshaohua113/jlc-ai-contest",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T15:05:44Z",
+    "pushed_at": "2026-12-14T15:50:35Z",
+    "size": 378,
+    "language": "JavaScript",
+    "description": "#嘉立创EDA AI生态热身赛 参赛项目：许愿式硬件流水线驾驶舱（AI Agent赛道）",
+    "license": null
+  },
+  {
+    "full_name": "Jelee0145/eprj3-linter",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-16T06:16:43Z",
+    "pushed_at": "2026-12-16T06:16:51Z",
+    "size": 76,
+    "language": "Python",
+    "description": "嘉立创 EDA 专业版 (.eprj3) 规则审图与一键修复工具 | #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "huachen19867/lceda-hardware-contract",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T13:34:50Z",
+    "pushed_at": "2026-12-09T01:35:16Z",
+    "size": 67991,
+    "language": "JavaScript",
+    "description": "嘉立创 EDA 专业版硬件契约测试与回归检查工具 (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "jiang-ke-y/CopperSafe-EDA",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-15T01:23:29Z",
+    "pushed_at": "2026-12-15T01:28:07Z",
+    "size": 5633,
+    "language": "Python",
+    "description": "CopperSafe｜嘉立创 PCB 载流与隔离间距预检 · 工具生态赛道 · #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "ywsxc-15/lceda-turbo",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-13T07:55:07Z",
+    "pushed_at": "2026-12-15T04:25:29Z",
+    "size": 243,
+    "language": "JavaScript",
+    "description": "LCEDA Turbo：面向 AI Agent 的嘉立创 EDA 批量事务与防卡顿加速层 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "terry65536/wish2eda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T04:17:45Z",
+    "pushed_at": "2026-12-05T04:42:50Z",
+    "size": 1956,
+    "language": "Python",
+    "description": "许愿式硬件开发 Agent — 一句话生成可编辑的嘉立创EDA工程 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "155qqw/pin-contract-audit",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-10T11:22:06Z",
+    "pushed_at": "2026-12-10T11:22:14Z",
+    "size": 50,
+    "language": "Python",
+    "description": "给 AI 画的电路板做验收：引脚契约校验与需求覆盖核对 | 嘉立创 EDA AI 生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "liangzhikeng-wq/lceda-preflight",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T06:26:48Z",
+    "pushed_at": "2026-12-07T10:42:41Z",
+    "size": 3323,
+    "language": "Python",
+    "description": "出板前哨 LCEDA-Preflight — 嘉立创EDA 出板前 AI 设计审查与自动修复 Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Just4Chen/lceda-design-review-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-10T07:17:49Z",
+    "pushed_at": "2026-12-14T03:25:09Z",
+    "size": 129,
+    "language": "JavaScript",
+    "description": "板鉴：嘉立创EDA 设计审查与增量改版 Agent（DSH Skill + Workflow，基于 lceda-pro CLI）#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "a1659746547/SchGuard-AI",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-07T09:43:49Z",
+    "pushed_at": "2026-12-10T03:09:05Z",
+    "size": 8241,
+    "language": "TypeScript",
+    "description": "嘉立创 EDA 跨手册深度语义审图与事务化自动修复闭环 Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "syh0531/lceda-pinmap-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T12:40:36Z",
+    "pushed_at": "2026-12-16T07:50:53Z",
+    "size": 129,
+    "language": "JavaScript",
+    "description": "基于嘉立创EDA CLI/.eprj3 的嵌入式引脚映射与外设驱动生成 AI Agent｜#嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "humbertcleopatr-hash/mechpcb-studio",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T02:40:32Z",
+    "pushed_at": "2026-12-15T08:21:45Z",
+    "size": 9830,
+    "language": "Python",
+    "description": "MechPCB Studio —— 基于嘉立创 .eprj3 与 OpenCASCADE 的板壳机电三维零干涉闭环协同 Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "lanmao436-crypto/lceda-cli-pcb-pipeline",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-10T04:48:32Z",
+    "pushed_at": "2026-12-11T08:30:37Z",
+    "size": 6282,
+    "language": "JavaScript",
+    "description": "用嘉立创EDA专业版内置 CLI 把 JSON 电路规格自动跑成可下单的 PCB #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "wangwangaijingjing/constraintkeeper-eda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-11T13:31:56Z",
+    "pushed_at": "2026-12-14T14:49:31Z",
+    "size": 9998,
+    "language": "Python",
+    "description": "守约 ConstraintKeeper-EDA —— 面向 AI 改版的约束漂移检测与声明一致性核验工具 #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "YongHaiKui/boardgate",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T12:55:16Z",
+    "pushed_at": "2026-12-09T02:03:41Z",
+    "size": 2610,
+    "language": "Python",
+    "description": "给 .eprj3 工程做合并前门禁：解析、语义化差分与规则阻断。嘉立创EDA AI生态热身赛参赛作品",
+    "license": null
+  },
+  {
+    "full_name": "KNUCLEUS/jlc_eda_ai",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-14T09:35:31Z",
+    "pushed_at": "2026-12-14T10:04:23Z",
+    "size": 44,
+    "language": "PowerShell",
+    "description": "面向新手的电路图元定位与交互解释辅助工具（基于嘉立创EDA） #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "lgpl-2.1",
+      "name": "GNU Lesser General Public License v2.1",
+      "spdx_id": "LGPL-2.1",
+      "url": "https://api.github.com/licenses/lgpl-2.1",
+      "node_id": "MDc6TGljZW5zZTEx"
+    }
+  },
+  {
+    "full_name": "yanyifei-coder/veriboard-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-16T03:21:06Z",
+    "pushed_at": "2026-12-16T08:04:49Z",
+    "size": 488,
+    "language": "Python",
+    "description": "可验证 AI 硬件设计 Agent —— 网表逐引脚断言闭环的端到端 EDA 工作流 #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "zhangmiao03/pcb-eco-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-13T17:09:23Z",
+    "pushed_at": "2026-12-16T05:17:58Z",
+    "size": 5632,
+    "language": "TypeScript",
+    "description": "硬件工程供应链齐套与多变体 ECO 重构 Agent（嘉立创EDA CLI / .eprj3 深度接入）#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "shufferchen/bms-param-config-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-14T06:48:13Z",
+    "pushed_at": "2026-12-16T05:44:44Z",
+    "size": 52,
+    "language": "Python",
+    "description": "#嘉立创EDA AI生态热身赛 BMS参数配置AI助手：基于原理图网表的保护阈值与均衡策略生成",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "Cao150702/sentence2pcb",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T14:37:19Z",
+    "pushed_at": "2026-12-09T04:52:49Z",
+    "size": 3812,
+    "language": "JavaScript",
+    "description": "一句话打样：从一句需求到嘉立创EDA工程并走到打样下单的 Agent Skill · #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "roshaninoida2233-cloud/jlc-pilot",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-09T02:34:54Z",
+    "pushed_at": "2026-12-10T04:15:30Z",
+    "size": 4773,
+    "language": "Python",
+    "description": "JLC-Pilot：面向嘉立创 SMT 量产交付的 AI 硬件审查、无损降本与增量改版 Skill #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "QINGZh66/wisheda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-09T07:25:49Z",
+    "pushed_at": "2026-12-09T08:04:48Z",
+    "size": 31,
+    "language": "Python",
+    "description": "WishEDA — 许愿式硬件开发Agent，一句话生成可打板的嘉立创EDA工程，参赛话题 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "Fpj5085/lceda-preflight-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-12T08:19:00Z",
+    "pushed_at": "2026-12-12T19:18:06Z",
+    "size": 49,
+    "language": "Python",
+    "description": "立创 EDA 投产前独立审核 Agent：下单前独立查错，并用盲测数据公开准确率 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "spdx_id": "AGPL-3.0",
+      "url": "https://api.github.com/licenses/agpl-3.0",
+      "node_id": "MDc6TGljZW5zZTE="
+    }
+  },
+  {
+    "full_name": "weizhinu/ai-glasses-pcb-workflow",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-13T08:36:05Z",
+    "pushed_at": "2026-12-16T07:42:33Z",
+    "size": 2931,
+    "language": "JavaScript",
+    "description": "零基础用 AI 许愿式开发 AI 眼镜主控板（ESP32-S3）的可复现工作流 — 嘉立创EDA AI生态热身赛参赛项目",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "wangpeng3177/lceda-guard",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T07:49:57Z",
+    "pushed_at": "2026-12-14T00:10:01Z",
+    "size": 1303,
+    "language": "TypeScript",
+    "description": "基于嘉立创EDA专业版 CLI 的原理图跨手册语义避坑审查与自动修复 Agent #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "qbwww/pdf-sch-converter",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-15T02:42:30Z",
+    "pushed_at": "2026-12-16T02:00:27Z",
+    "size": 310,
+    "language": "Python",
+    "description": "适用范围内将矢量 PDF 原理图转换为嘉立创 EDA 可编辑工程（.eprj3/.sch）的 WorkBuddy Agent Skill ｜ #嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "zbzbhs/eda-project-refactor-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-10T04:03:25Z",
+    "pushed_at": "2026-12-10T04:34:33Z",
+    "size": 40,
+    "language": "JavaScript",
+    "description": "嘉立创EDA AI工程改版助手：检索参考工程、规划改动、受控修改与可核验验证。#嘉立创EDA AI生态热身赛",
+    "license": null
+  },
+  {
+    "full_name": "IUaena-CC/circuitguard-eda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T08:37:19Z",
+    "pushed_at": "2026-12-15T00:47:15Z",
+    "size": 3460,
+    "language": "TypeScript",
+    "description": "CircuitGuard：面向嘉立创EDA的跨手册深度语义审查、画布定位与事务级自动修复 Agent (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "dsh-guangyu/eda-pcb-",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-07T15:08:36Z",
+    "pushed_at": "2026-12-11T09:20:12Z",
+    "size": 7,
+    "language": null,
+    "description": "嘉立创EDA AI 生态热身赛参赛作品：用 AI Agent 在嘉立创EDA专业版完成 CH339W 8.2 PD 集线器（原理图 → PCB → Gerber/BOM）。",
+    "license": null
+  },
+  {
+    "full_name": "downsslowly/SpecGuard-EDA",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T17:06:25Z",
+    "pushed_at": "2026-12-10T16:20:40Z",
+    "size": 21528,
+    "language": "Python",
+    "description": "SpecGuard-EDA：面向嘉立创EDA专业版（.eprj3）的板级替代料适配审查与事务级 ECO 复验 Agent（#嘉立创EDA AI生态热身赛）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "lch-creat/eda-power-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T12:53:37Z",
+    "pushed_at": "2026-12-14T04:59:20Z",
+    "size": 93,
+    "language": "Python",
+    "description": "AI Agent 工作流：在嘉立创 EDA 里生成电源板，并输出可机器核验的电源体检报告 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "whycantiusemyname/eprj3-lens",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T15:05:57Z",
+    "pushed_at": "2026-12-14T01:24:41Z",
+    "size": 8402,
+    "language": "Python",
+    "description": "eprj3-lens: 面向 AI Agent 的嘉立创 .eprj3 工程师级视觉显微镜、2D 物理分析与可扩展检查底座 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "1321machine/boardcheck",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T10:05:58Z",
+    "pushed_at": "2026-12-05T14:51:23Z",
+    "size": 341,
+    "language": "Python",
+    "description": "设计完成后的 PCB/原理图交付前审查：读 .eprj3、查错、给修改建议、能修复的自动修（嘉立创EDA AI 生态热身赛作品）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "lYI-Dirt/Idea-express",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T06:11:25Z",
+    "pushed_at": "2026-12-13T11:33:49Z",
+    "size": 155,
+    "language": null,
+    "description": "许愿式全过程硬件开发工具：多级智能体协作，从一句构想到原理图/PCB/BOM/制造文件。#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    }
+  },
+  {
+    "full_name": "yxwh11888-xy/PinBridge",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-05T10:44:58Z",
+    "pushed_at": "2026-12-13T01:06:35Z",
+    "size": 3696,
+    "language": "Python",
+    "description": "面向嘉立创EDA专业版的软硬双向闭环嵌入式开发 AI 助手（CLI + 可视化工作台 + 多模型评测） #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "caiminqian/geotruth",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-09T11:07:54Z",
+    "pushed_at": "2026-12-15T12:44:20Z",
+    "size": 750,
+    "language": "Python",
+    "description": "几何真源·几何级DFM核验引擎 — 基于嘉立创EDA专业版 CLI 与 .eprj3 源数据的几何级设计数据核验工具 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "xcq-code/sip-si-assistant",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-07T05:38:45Z",
+    "pushed_at": "2026-12-08T08:30:01Z",
+    "size": 21436,
+    "language": "Python",
+    "description": "嘉立创 EDA AI 生态热身赛 · 工具生态赛道：板级信号完整性检查与叠层规划助手（CLI，双引擎场解 + 六类板级检查 + 闭环写回）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "wice2261-ux/CircuitPack-CoOpt",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T06:11:02Z",
+    "pushed_at": "2026-12-09T12:28:37Z",
+    "size": 596,
+    "language": "Python",
+    "description": "电路包与摆布协同引擎 | 面向嘉立创EDA专业版 (.eprj3 + CLI) 的双向标准化硬件包与可插拔摆布协同引擎 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "Pratricia/matecheck",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-12T16:27:14Z",
+    "pushed_at": "2026-12-15T05:48:54Z",
+    "size": 810,
+    "language": "Python",
+    "description": "板对板对接检查：读嘉立创EDA专业版 .eprj3 工程，导出接口规格书、检查两块板能不能插一起。嘉立创EDA AI生态热身赛参赛作品",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "MLH-999/LR2012-PA-8W-Lora-Board",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T06:50:50Z",
+    "pushed_at": "2026-12-15T02:27:23Z",
+    "size": 43806,
+    "language": "JavaScript",
+    "description": "LR2012 + 8W PA Sub-GHz大功率LoRa数传板 —— 嘉立创EDA AI生态热身赛参赛作品，AI Agent端到端生成原理图/PCB/BOM，支持增量改版与DRC/DFM闭环复验",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "XinOrigin/pogoforge",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-07T08:20:08Z",
+    "pushed_at": "2026-12-08T07:43:52Z",
+    "size": 52056,
+    "language": "TypeScript",
+    "description": "PogoForge (探针工坊) — 嘉立创EDA专业版 1:1 三层机电针床治具离线编译器 + 零安装 3D 爆炸图浏览器工作台 (#嘉立创EDA AI生态热身赛)",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "zyx781/copperledger",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T04:10:46Z",
+    "pushed_at": "2026-12-16T05:37:13Z",
+    "size": 9441,
+    "language": "HTML",
+    "description": "铜账 CopperLedger · 硬件工程可信判定与对账系统 — 判定 DRC 判词该信哪一条，并证明修复没有引入回归（嘉立创EDA AI生态热身赛 · 工具生态赛道）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "DawuYang/wishboard",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-06T07:38:48Z",
+    "pushed_at": "2026-12-06T08:54:08Z",
+    "size": 91,
+    "language": "Python",
+    "description": "许愿板 WishBoard - 许愿式端到端硬件开发 Agent：一句话构想 → 需求契约 → 选型 → 原理图 → PCB → 制造文件 → 增量改版 | 嘉立创EDA AI生态热身赛参赛作品",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "FaZheng820169/wishcraft-eda",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-08T16:17:04Z",
+    "pushed_at": "2026-12-09T16:46:58Z",
+    "size": 2763,
+    "language": "JavaScript",
+    "description": "许愿式软硬件与板壳协同智能体工作台 — 基于板壳空间契约与嘉立创EDA CLI/.eprj3的全栈硬件开发Agent平台 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  {
+    "full_name": "Ji-Mu-Star/jlc-eco-agent",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-15T14:15:28Z",
+    "pushed_at": "2026-12-15T14:49:14Z",
+    "size": 214,
+    "language": "Python",
+    "description": "嘉立创EDA (.eprj3 & CLI) 智能电路裕量审查、SMT基础库降本与自动化工程改版 AI Agent（支持 MCP / Web Studio / 阿里云百炼 Qwen 实测全通）#嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "AkiyamaYukina/returnscope",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-11T09:36:31Z",
+    "pushed_at": "2026-12-14T05:34:04Z",
+    "size": 8162,
+    "language": "TypeScript",
+    "description": "回流透视 ReturnScope：在嘉立创EDA 里实时仿真 PCB 回流电流的插件，量化跨分割、换层缺回流过孔带来的环路电感与辐射 #嘉立创EDA AI生态热身赛",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  {
+    "full_name": "camura-io/lceda-agent-toolbox",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-07T08:31:53Z",
+    "pushed_at": "2026-12-14T12:52:15Z",
+    "size": 324,
+    "language": "Python",
+    "description": "立创EDA实用Agent工具箱：四合一模块化 Skill，覆盖原理图+PCB增强DRC、跨芯片引脚对齐、SMT省钱换料平替与芯片手册查引脚（#嘉立创EDA AI生态热身赛）",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  },
+  {
+    "full_name": "WindyPro-rourou/lceda-forge",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "created_at": "2026-12-04T10:01:44Z",
+    "pushed_at": "2026-12-06T07:15:53Z",
+    "size": 19661,
+    "language": "JavaScript",
+    "description": "嘉立创 EDA 工程锻造厂 —— 纯 Node.js 零依赖的交付包校验 CLI：25 项校验 / 533 断言 / 3 套真实交付包命中 7 类真实缺陷。#嘉立创EDA AI生态热身赛 #嘉立创EDA CLI API AI硬件开发工具生态热身赛",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    }
+  }
+]
