@@ -1,8 +1,8 @@
 # Chip2Lib 验收基准报告（A1–A9）
 
-- 生成时间：2026-12-16T20:07:13+08:00
+- 生成时间：2026-12-16T20:11:46+08:00
 - 环境：Python 3.11.9 / Windows-10-10.0.26300-SP0
-- lceda-pro 实测：是；耗时 91.6s
+- lceda-pro 实测：是；耗时 97.6s
 - 复现：`chip2lib bench`（或 `python -m chip2lib.bench`）
 
 | 编号 | 验收项 | 结果 | 关键数字 |

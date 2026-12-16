@@ -1,12 +1,12 @@
 {
   "tool": "Chip2Lib 芯库",
-  "generated_at": "2026-12-16T20:07:13+08:00",
+  "generated_at": "2026-12-16T20:11:46+08:00",
   "environment": {
     "python": "3.11.9",
     "platform": "Windows-10-10.0.26300-SP0"
   },
   "lceda_verified": true,
-  "elapsed_sec": 91.6,
+  "elapsed_sec": 97.6,
   "summary": {
     "A1": true,
     "A2": true,
