@@ -30,7 +30,7 @@
 | A8 多模型兼容 | 6 家 OpenAI 兼容厂商预设（OpenAI / DeepSeek / 通义 / Moonshot / 豆包 / 智谱），无 Key 自动降级确定性模式；mock HTTP 端到端测试覆盖 3 家 |
 | A9 社区交付 | 公开仓库 [`gongplus/chip2lib`](https://github.com/gongplus/chip2lib) 已推送且统一话题完整保留；演示视频（1080p 中文字幕）发布于 [GitHub Release v1.0.0](https://github.com/gongplus/chip2lib/releases/tag/v1.0.0)；调研/立项/规则/许可/视频文档齐全；真实用户反馈持续收集 |
 
-完整逐项数据见 [`bench/report.md`](bench/report.md)（机器可读版 [`bench/benchmark.json`](bench/benchmark.json)）。
+完整逐项数据见 [`bench/report.md`](bench/report.md)（机器可读版 [`bench/benchmark.json`](bench/benchmark.json)）。赛事提交物速查与复现清单见 [`docs/03_提交说明与复现清单.md`](docs/03_提交说明与复现清单.md)。
 
 ## 安装
 
@@ -167,7 +167,7 @@ bench/        benchmark.json + report.md（A1–A9 基准报告）
 src/chip2lib/ 核心包（extract/ 抽取、ipc7351/ 封装、symbol/footprint/eprj3 格式、check/mutate/rules、builder/cases/verify/official/bench/cli）
 tests/        61 项 pytest 测试
 scripts/      芯片卡重建等辅助脚本
-docs/         竞品调研报告、立项文案、CLI 验证记录、演示视频（成片/封面/字幕/旁白）
+docs/         竞品调研报告、立项与提交说明、CLI 验证记录、演示视频（成片/封面/字幕/旁白）
 research/     竞品调研原始数据（GitHub 话题仓库清单）
 dist/         本地生成物（chip2lib build --library 输出，未入库）
 references/   官方四层板参考工程（版权材料，未入库）
